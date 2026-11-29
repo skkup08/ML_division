@@ -1,0 +1,10 @@
+{
+  "equipment26_min200.pt": {
+    "bytes": 5535664,
+    "sha256": "18301a841a98fbcb5501511788f93dd7153c24dd56f284cb50a2891ee54a91bd"
+  },
+  "equipment26_anysize.tflite": {
+    "bytes": 10596132,
+    "sha256": "ac877852b8bc52f554b478d9e0976569aeaa9b3e377e482e49b81f80cbeb92cd"
+  }
+}

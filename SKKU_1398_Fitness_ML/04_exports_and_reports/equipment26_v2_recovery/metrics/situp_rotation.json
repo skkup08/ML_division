@@ -1,0 +1,14 @@
+[
+  {
+    "rotation_degrees": 0,
+    "top_class": 22,
+    "top_score": 0.8119369745254517,
+    "iou": 0.9655405670416474
+  },
+  {
+    "rotation_degrees": 180,
+    "top_class": 21,
+    "top_score": 0.5811518430709839,
+    "iou": 0.9557879886895713
+  }
+]

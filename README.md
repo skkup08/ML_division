@@ -2,13 +2,15 @@
 
 이 모델은 헬스장 사진에서 26종 운동기구의 종류와 위치를 찾습니다. 예를 들어 트레드밀과 레그 컬 머신이 함께 찍혔다면, 앱에서 각 기구 위에 이름과 상자를 표시할 수 있습니다. 성균관대 1398피트니스센터의 기구 목록을 기준으로 학습했으며, 센터에서 직접 촬영한 사진을 이용한 성능 검증은 남아 있습니다.
 
+**v2 AP50 보강 후보** · 26종 모델의 재현율과 AP50 하락 사례를 사진별로 확인하고, 사진과 정답 상자를 함께 회전하는 학습을 비교했습니다. 같은 테스트 205장에서 직전 mAP50 91.95% → **97.63%**, mAP50–95 77.18% → **87.32%**입니다. 실제 앱 1위 적중은 직전 184/205장, 이번 176/205장입니다. 기구명을 하나만 표시하는 앱은 직전 배포본을 우선 권장합니다. [v1부터 이번 v2까지의 개선 내역·원인 분석](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_v2_recovery/README.md) · [26종 기구별 결과](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_v2_recovery/metrics/per_class_26.csv) · [앱용 TFLite](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_v2_recovery/model/equipment26_anysize.tflite) · [PyTorch 가중치](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_v2_recovery/model/equipment26_recovery.pt)
+
 **2026년 11월 29일 재제작 모델**은 학습 사진 3,644장으로 다시 학습한 26종 탐지기입니다. 테스트 205장에서 mAP50은 91.95%, mAP50–95는 77.18%였습니다. 앱용 TFLite는 임의 크기의 RGB 사진 한 장을 받아 기구별 점수 26개와 상자를 반환합니다. [모델·README ZIP](https://codeload.github.com/skkup08/ML_division/zip/refs/heads/build/equipment26-min200-20261129) · [입출력 예제와 기구별 성능](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_min200_rebuild_20261129/README.md)
 
 **2026년 11월 24일 v2 보강 실험**에서는 기존 테스트 AP50이 90% 미만인 6종에 516장을 추가해 각 200장으로 학습했습니다. 같은 테스트 205장에서 전체 mAP50은 91.85%에서 92.01%로, mAP50–95는 79.67%에서 76.90%로 바뀌었습니다. 펙토럴 플라이는 74.63%에서 95.50%로 올라갔고 체스트 프레스는 89.34%에서 78.12%로 내려갔습니다. [보강 모델·기구별 성능·현장 검증 과제](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_min200_20261124/README.md)
 
 | 하려는 일 | 먼저 열 파일 |
 | --- | --- |
-| 새 모델로 사진 한 장에서 상위 1~26종 표시하기 | [입출력 예제](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_min200_rebuild_20261129/README.md) · [26종 전체 성능표](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_min200_rebuild_20261129/metrics/per_class_26.csv) |
+| 사진 한 장에서 상위 1~26종 표시하기 | [앱 1위 기준 권장 모델](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_min200_rebuild_20261129/README.md) · [AP50 보강 후보와 앱 실측 비교](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_v2_recovery/README.md#앱에서-테스트-사진을-실제로-넣었을-때) |
 | 라벨 좌표와 학습 에포크 확인하기 | [픽셀 상자 변환 예제 · v1/v2 설정 · 실제 조기 종료 로그](docs/LABELING_AND_TRAINING.md) |
 | 실제 사진과 코드로 학습 과정 보기 | [학습 사진 · 정답 라벨 · Colab 코드 · 테스트 예측](#사진으로-따라가는-v2-학습-과정) |
 | **관심 있는 종목의 수집량과 실제 학습량 확인하기** | [26종 기구별 수집 후보와 v1·v2 학습·검증·테스트 사진 수](TRAINING_DATA.md) |

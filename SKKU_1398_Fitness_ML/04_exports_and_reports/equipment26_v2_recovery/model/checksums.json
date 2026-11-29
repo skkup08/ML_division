@@ -1,0 +1,10 @@
+{
+  "equipment26_anysize.tflite": {
+    "bytes": 10545000,
+    "sha256": "12c6b78717017f3982fb0963e6c745c672e2443799a0bfb8941db58793cb63e7"
+  },
+  "equipment26_recovery.pt": {
+    "bytes": 5489050,
+    "sha256": "5fba4f0fdb6c45d7043f248a982740b1195b25209cae98cbf3bed1fb0040a4a2"
+  }
+}

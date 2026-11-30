@@ -2,23 +2,35 @@
 
 이 모델은 헬스장 사진에서 26종 운동기구의 종류와 위치를 찾습니다. 예를 들어 트레드밀과 레그 컬 머신이 함께 찍혔다면, 앱에서 각 기구 위에 이름과 상자를 표시할 수 있습니다. 성균관대 1398피트니스센터의 기구 목록을 기준으로 학습했으며, 센터에서 직접 촬영한 사진을 이용한 성능 검증은 남아 있습니다.
 
-**v2 AP50 보강 후보** · 26종 모델의 재현율과 AP50 하락 사례를 사진별로 확인하고, 사진과 정답 상자를 함께 회전하는 학습을 비교했습니다. 같은 테스트 205장에서 직전 mAP50 91.95% → **97.63%**, mAP50–95 77.18% → **87.32%**입니다. 실제 앱 1위 적중은 직전 184/205장, 이번 176/205장입니다. 기구명을 하나만 표시하는 앱은 직전 배포본을 우선 권장합니다. [v1부터 이번 v2까지의 개선 내역·원인 분석](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_v2_recovery/README.md) · [26종 기구별 결과](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_v2_recovery/metrics/per_class_26.csv) · [앱용 TFLite](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_v2_recovery/model/equipment26_anysize.tflite) · [PyTorch 가중치](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_v2_recovery/model/equipment26_recovery.pt)
+## 2026년 11월 30일 기준 모델 선택
 
-**2026년 11월 29일 재제작 모델**은 학습 사진 3,644장으로 다시 학습한 26종 탐지기입니다. 테스트 205장에서 mAP50은 91.95%, mAP50–95는 77.18%였습니다. 앱용 TFLite는 임의 크기의 RGB 사진 한 장을 받아 기구별 점수 26개와 상자를 반환합니다. [모델·README ZIP](https://codeload.github.com/skkup08/ML_division/zip/refs/heads/build/equipment26-min200-20261129) · [입출력 예제와 기구별 성능](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_min200_rebuild_20261129/README.md)
+사진 한 장에 **기구 이름 하나를 표시하는 앱**에는 11월 29일 재제작본을 권장합니다. 내부 테스트 사진 205장 중 184장에서 첫 번째 후보가 정답이었습니다. **기구 종류와 상자 위치를 함께 평가하는 실험**에서는 회전 증강 후보가 더 높은 탐지 점수를 기록했습니다. 아래 모델 이름을 누르면 해당 TFLite 파일이 열립니다.
 
-**2026년 11월 24일 v2 보강 실험**에서는 기존 테스트 AP50이 90% 미만인 6종에 516장을 추가해 각 200장으로 학습했습니다. 같은 테스트 205장에서 전체 mAP50은 91.85%에서 92.01%로, mAP50–95는 79.67%에서 76.90%로 바뀌었습니다. 펙토럴 플라이는 74.63%에서 95.50%로 올라갔고 체스트 프레스는 89.34%에서 78.12%로 내려갔습니다. [보강 모델·기구별 성능·현장 검증 과제](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_min200_20261124/README.md)
+| 모델 | 첫 번째 후보 적중 | 상위 3개 안에 정답 | mAP50 | mAP50–95 |
+| --- | ---: | ---: | ---: | ---: |
+| [11월 29일 재제작본](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_min200_rebuild_20261129/model/equipment26_anysize.tflite) | 184/205 (89.76%) | 198/205 (96.59%) | 91.95% | 77.18% |
+| [회전 증강 후보](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_v2_recovery/model/equipment26_anysize.tflite) | 176/205 (85.85%) | 190/205 (92.68%) | 97.63% | 87.32% |
+
+두 모델은 같은 테스트 사진 205장(정답 상자 207개)으로 평가했습니다. 후보 적중은 TFLite가 매긴 순위에 사진 속 정답 기구가 포함됐는지 셉니다. mAP는 기구별로 예측 상자가 정답과 얼마나 겹치는지까지 평가합니다. 탐지 평가의 입력 크기는 재제작본 640픽셀, 회전 증강 후보 448픽셀입니다. 센터에서 직접 찍은 사진에 대한 검증은 남아 있습니다. [사진별 순위 평가 코드](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_v2_recovery/code/evaluate_app.py) · [기구별 1위·상위 3개 적중 건수](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_v2_recovery/metrics/app_topk.json) · [같은 해상도에서의 탐지 비교](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_v2_recovery/metrics/resolution_test_controls.csv)
+
+### 무엇을 바꿔 학습했나
+
+- **11월 1일 v2**에서는 메가맥스와 더블 트위스트의 학습 사진을 각각 100장으로 늘렸습니다. v1 가중치에서 이어서 70에포크를 학습했고, 검증 결과가 가장 좋았던 50에포크 가중치를 골랐습니다. [v1·v2 사진과 학습 코드](#사진으로-따라가는-v2-학습-과정)
+- **11월 24일 보강과 29일 재제작**에는 기존 테스트 AP50이 90% 미만이었던 6종에 516장을 추가한 데이터셋을 사용했습니다. 보강한 6종은 각각 학습 사진이 200장이 됐고, 26종 전체 학습 사진은 3,644장입니다. 재제작본은 8에포크 중 검증 결과가 가장 좋았던 7에포크 가중치를 사용합니다. [추가 사진의 출처·라벨](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_min200_20261124/additions/sources.csv) · [재제작 학습 기록](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_min200_rebuild_20261129/metrics/training_history.csv)
+- **회전 증강 후보**는 11월 1일 가중치에서 다시 출발했습니다. 기존 학습 자료에서 26종 사진 1,054장을 골라 학습할 때 50% 확률로 사진과 정답 상자를 함께 90도, 180도 또는 270도 돌렸습니다. 448×448 입력, 배치 12로 5에포크를 학습했고, 검증 mAP50–95가 가장 높았던 1에포크 가중치를 선택했습니다. 테스트에서는 각 사진을 원래 방향으로 한 번씩 처리했습니다. [사진과 상자 좌표를 회전하는 코드](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_v2_recovery/code/train_rotations.py) · [에포크별 검증 결과](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_v2_recovery/metrics/orientation_training_history.csv)
 
 | 하려는 일 | 먼저 열 파일 |
 | --- | --- |
-| 사진 한 장에서 상위 1~26종 표시하기 | [앱 1위 기준 권장 모델](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_min200_rebuild_20261129/README.md) · [AP50 보강 후보와 앱 실측 비교](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_v2_recovery/README.md#앱에서-테스트-사진을-실제로-넣었을-때) |
-| 라벨 좌표와 학습 에포크 확인하기 | [픽셀 상자 변환 예제 · v1/v2 설정 · 실제 조기 종료 로그](docs/LABELING_AND_TRAINING.md) |
-| 실제 사진과 코드로 학습 과정 보기 | [학습 사진 · 정답 라벨 · Colab 코드 · 테스트 예측](#사진으로-따라가는-v2-학습-과정) |
-| **관심 있는 종목의 수집량과 실제 학습량 확인하기** | [26종 기구별 수집 후보와 v1·v2 학습·검증·테스트 사진 수](TRAINING_DATA.md) |
-| 모바일 앱에 26종 기구 인식 넣기 | [v2 TFLite 모델](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_tflite_20261101T034127Z/equipment26_fp32.tflite) · [출력 번호와 한글 기구명 대응표](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_tflite_20261101T034127Z/class_mapping.json) |
-| Python에서 기구 인식 모델 사용하기 | [v2 가중치 best.pt](SKKU_1398_Fitness_ML/03_training_runs/equipment26_min100_retrain_20261101T020110Z/fit/weights/best.pt) |
-| Colab에서 26종 모델 학습 과정 따라가기 | [재학습 노트북](SKKU_1398_Fitness_ML/01_notebooks/equipment26_min100_round1_20261101.ipynb) · [데이터 준비 기록](SKKU_1398_Fitness_ML/02_dataset) |
+| 기구별로 몇 장을 수집했고 실제 몇 장을 학습했는지 확인하기 | [26종의 초기 수집량·버전별 학습량](TRAINING_DATA.md) |
+| 사진 한 장이 정답 라벨과 예측 상자로 바뀌는 과정 보기 | [실제 사진·라벨·Colab 코드](#사진으로-따라가는-v2-학습-과정) · [라벨 좌표 계산과 v1·v2 학습 로그](docs/LABELING_AND_TRAINING.md) |
+| 앱에서 사진 한 장으로 기구명과 후보 순위 얻기 | [재제작본 입력·출력과 실행 예제](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_min200_rebuild_20261129/README.md) · [출력 번호와 한글 기구명](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_min200_rebuild_20261129/model/class_mapping.json) |
+| Python에서 모델 불러오기 | [재제작본 가중치](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_min200_rebuild_20261129/model/equipment26_min200.pt) · [회전 증강 후보 가중치](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_v2_recovery/model/equipment26_recovery.pt) |
+| 어느 기구에서 결과가 달라졌는지 확인하기 | [체스트 프레스·싯업 벤치 사례 분석](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_v2_recovery/README.md) · [26종별 데이터와 점수](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_v2_recovery/metrics/per_class_26.csv) |
+| 11월 1일 v2 학습을 Colab에서 따라 하기 | [재학습 노트북](SKKU_1398_Fitness_ML/01_notebooks/equipment26_min100_round1_20261101.ipynb) · [데이터 준비 기록](SKKU_1398_Fitness_ML/02_dataset) |
 
 ## 사진으로 따라가는 v2 학습 과정
+
+아래 사진과 Colab 로그는 11월 1일 v2 실행에서 가져왔습니다.
 
 ### 1. 어떤 사진을 골랐고 무엇을 정답으로 삼았나
 
@@ -83,7 +95,7 @@ mAP50은 예측 상자와 정답 상자의 겹침 비율(교집합 ÷ 합집합)
 
 ## 앱에서 사진을 기구 이름과 위치로 바꾸기
 
-아래는 11월 1일 v2의 원시 탐지 출력 규격입니다. 11월 24일 보강 모델은 원본 크기의 RGB 사진을 받아 크기 변환을 내부에서 처리하며, 기구별 최고점 26개와 각 점수에 대응하는 상자를 반환합니다. [보강 모델 입력·출력과 Top‑K 예제](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_min200_20261124/README.md#앱-입력과-출력)
+현재 두 TFLite 모델은 원본 크기의 RGB 사진을 받아 기구별 최고 점수 26개와 각 점수에 대응하는 상자를 반환합니다. 아래 1~3단계는 11월 1일 v2 파일의 원시 출력을 처리하는 방법입니다. [재제작본 앱 예제](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_min200_rebuild_20261129/README.md#앱-입력과-출력) · [회전 증강 후보 앱 예제](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_v2_recovery/README.md#앱-입력과-결과)
 
 1. **사진을 준비합니다.** 원본 비율을 유지해 크기를 조정하고 여백을 더해 640×640으로 만듭니다. RGB 값을 255로 나눠 0~1 범위로 맞춘 뒤, 이미지 한 장을 `float32 [1, 3, 640, 640]` 형태로 전달합니다.
 2. **모델의 출력값을 읽습니다.** 출력 형태는 `[1, 30, 8400]`입니다. 8,400개 후보 각각에 상자 좌표 4개와 기구별 점수 26개가 들어 있습니다. 후보마다 점수가 가장 높은 기구의 번호를 한글 이름으로 바꿉니다. [라벨 순서](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_tflite_20261101T034127Z/labels.txt) · [한글 기구명](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_tflite_20261101T034127Z/class_mapping.json)

@@ -1,0 +1,17 @@
+{
+  "station": {
+    "n": 20,
+    "score_max_error": 3.8743019104003906e-07,
+    "winning_box_max_error": 5.960464477539063e-08
+  },
+  "views": {
+    "n": 20,
+    "score_max_error": 6.556510925292969e-07,
+    "winning_box_max_error": 5.960464477539063e-08
+  },
+  "val": {
+    "n": 204,
+    "score_max_error": 5.960464477539062e-07,
+    "winning_box_max_error": 5.960464477539063e-08
+  }
+}

@@ -1,5 +1,7 @@
 # v4 · 12월 5일 촬영 구도별 점수 보정
 
+이 문서는 첫 보정 모델의 기록입니다. **[기존 정답을 유지하도록 학습한 새 v4 후보](SELECTIVE.md)**에서 최신 파일과 두 모델의 비교 결과를 확인하세요. 아래 실행 예제는 첫 모델을 사용합니다.
+
 [AI Gym 운동기구 인식](../../../README.md) · [v1~v4 모델 파일과 학습 출발점](../../../docs/EXPERIMENTS.md#개발-단계와-모델-파일)
 
 [실험용 TFLite](model/equipment26_field_448.tflite) · [한글 기구명과 번호](model/classes.json) · [파일 크기와 SHA-256](model/checksums.json) · [사진 한 장 실행하기](#실행)

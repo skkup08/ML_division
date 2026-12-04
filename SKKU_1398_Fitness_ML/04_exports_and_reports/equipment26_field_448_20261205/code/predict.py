@@ -6,12 +6,13 @@ import numpy as np
 from selection import select,rerank_region
 ROOT=Path(__file__).resolve().parents[1]/'model'
 
-def predict(path,region=None,focus=None,runner=None):
+def predict(path,region=None,focus=None,runner=None,selective=False):
     with Image.open(path) as source:
         image=np.asarray(ImageOps.exif_transpose(source).convert('RGB'))
     if runner is None:
         from ai_edge_litert.interpreter import Interpreter
-        engine=Interpreter(model_path=str(ROOT/'equipment26_field_448.tflite'),num_threads=2)
+        filename='equipment26_v4_selective_448.tflite' if selective else 'equipment26_field_448.tflite'
+        engine=Interpreter(model_path=str(ROOT/filename),num_threads=2)
         fn=engine.get_signature_runner('rank')
         def runner(a):
             r=fn(image=a[None])
@@ -32,5 +33,6 @@ if __name__=='__main__':
     cli.add_argument('image')
     cli.add_argument('--region',nargs=4,type=float)
     cli.add_argument('--focus',nargs=2,type=float)
+    cli.add_argument('--selective',action='store_true',help='Use the new selective v4 candidate')
     args=cli.parse_args()
-    print(json.dumps(predict(args.image,args.region,args.focus),ensure_ascii=False,indent=2))
+    print(json.dumps(predict(args.image,args.region,args.focus,selective=args.selective),ensure_ascii=False,indent=2))

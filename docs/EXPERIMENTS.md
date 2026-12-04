@@ -15,6 +15,7 @@ v1~v4는 해결하려던 문제에 따라 묶은 개발 단계입니다. 파일�
 | v4 | 사진과 정답 상자를 함께 회전해 학습 | v2 | [회전 모델](../SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_v2_recovery/model/equipment26_anysize.tflite) · [실험](../SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_v2_recovery/README.md) |
 | v4 | 12월 4일 · 센터 사진과 부분 가림으로 분류층 조정 | 11월 29일 v3 | [센터 모델](../SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_center_448_20261204/model/equipment26_center_448.tflite) · [실험](../SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_center_448_20261204/README.md) |
 | **v4** | **12월 5일 · 실물과 촬영 구도별로 기구 점수 보정** | 11월 29일 v3 | **현장 테스트용** · [TFLite](../SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_field_448_20261205/model/equipment26_field_448.tflite) · [실험](../SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_field_448_20261205/README.md) |
+| **v4** | **12월 5일 · 위치가 맞은 오답만 골라 보정** | 11월 29일 v3 | **새 현장 테스트용** · [TFLite](../SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_field_448_20261205/model/equipment26_v4_selective_448.tflite) · [실험](../SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_field_448_20261205/SELECTIVE.md) |
 
 **같은 이름의 파일에 주의하세요.** v3 권장본과 v4 회전 모델은 모두 `equipment26_anysize.tflite`입니다. 앱 권장본은 `equipment26_min200_rebuild_20261129` 폴더에 있습니다. [v2 TFLite](../SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_tflite_20261101T034127Z/input_output_spec.json)는 `float32 [1,3,640,640]`을 받아 `[1,30,8400]`을 반환하므로 v3의 `rank` 예제를 그대로 쓸 수 없습니다.
 
@@ -182,7 +183,9 @@ flowchart TD
 
 </details>
 
-12월 5일 v4 보정 모델은 내부 테스트 205장 중 190장에서 이름과 위치를 함께 맞혔습니다. 같은 448픽셀 기본 모델은 189장, 640픽셀 v3 권장본은 184장이었습니다. 해상도를 고정하면 보정 학습으로 늘어난 적중은 한 장입니다. 다시 학습한 배포 파일의 독립적인 현장 검증은 남아 있습니다. [현장 분리 평가와 내부 테스트](../SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_field_448_20261205/README.md#두-종류의-현장-평가)
+12월 5일의 첫 v4 보정 모델은 내부 테스트 205장 중 190장에서 이름과 위치를 함께 맞혔습니다. 같은 448픽셀 기본 모델은 189장, 640픽셀 v3 권장본은 184장이었습니다. 해상도를 고정하면 보정 학습으로 늘어난 적중은 한 장입니다. 다시 학습한 배포 파일의 독립적인 현장 검증은 남아 있습니다. [현장 분리 평가와 내부 테스트](../SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_field_448_20261205/README.md#두-종류의-현장-평가)
+
+[새 v4 실험](../SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_field_448_20261205/SELECTIVE.md)은 이미 맞힌 사진의 점수를 유지하도록 학습했습니다. 같은 실물의 다른 구도 20장에서 기존 v4보다 2장 더 맞혔고, 실물을 통째로 뺀 조건에서는 9장으로 같았습니다. 내부 테스트는 189/205장, 인위적으로 가린 테스트는 176/205장입니다.
 
 ## 한계와 다음 검증
 

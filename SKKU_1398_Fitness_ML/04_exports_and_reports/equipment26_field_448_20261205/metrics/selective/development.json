@@ -1,0 +1,2073 @@
+{
+  "views": {
+    "app640": {
+      "n": 20,
+      "top1": 6,
+      "joint": 5,
+      "threshold_025": {
+        "shown": 17,
+        "wrong": 11.0,
+        "wrong_or_misplaced": 12.0
+      },
+      "same_coverage": {
+        "app_v3_count": {
+          "shown": 17,
+          "wrong": 11.0,
+          "wrong_or_misplaced": 12.0
+        },
+        "base448_count": {
+          "shown": 17,
+          "wrong": 11.0,
+          "wrong_or_misplaced": 12.0
+        },
+        "80pct": {
+          "shown": 16,
+          "wrong": 11.0,
+          "wrong_or_misplaced": 12.0
+        }
+      },
+      "paired": {
+        "base448": {
+          "fixed": 0,
+          "lost": 4
+        },
+        "old448": {
+          "fixed": 0,
+          "lost": 7
+        },
+        "selective": {
+          "fixed": 0,
+          "lost": 9
+        },
+        "enriched": {
+          "fixed": 0,
+          "lost": 7
+        },
+        "camera": {
+          "fixed": 0,
+          "lost": 9
+        },
+        "guarded": {
+          "fixed": 0,
+          "lost": 9
+        }
+      },
+      "per_class": {
+        "6": {
+          "n": 6,
+          "joint": 5
+        },
+        "14": {
+          "n": 8,
+          "joint": 0
+        },
+        "20": {
+          "n": 6,
+          "joint": 0
+        }
+      },
+      "representative_joint": 3
+    },
+    "base448": {
+      "n": 20,
+      "top1": 9,
+      "joint": 9,
+      "threshold_025": {
+        "shown": 17,
+        "wrong": 8.0,
+        "wrong_or_misplaced": 8.0
+      },
+      "same_coverage": {
+        "app_v3_count": {
+          "shown": 17,
+          "wrong": 8.0,
+          "wrong_or_misplaced": 8.0
+        },
+        "base448_count": {
+          "shown": 17,
+          "wrong": 8.0,
+          "wrong_or_misplaced": 8.0
+        },
+        "80pct": {
+          "shown": 16,
+          "wrong": 7.0,
+          "wrong_or_misplaced": 7.0
+        }
+      },
+      "paired": {
+        "app640": {
+          "fixed": 4,
+          "lost": 0
+        },
+        "old448": {
+          "fixed": 0,
+          "lost": 3
+        },
+        "selective": {
+          "fixed": 0,
+          "lost": 5
+        },
+        "enriched": {
+          "fixed": 0,
+          "lost": 3
+        },
+        "camera": {
+          "fixed": 0,
+          "lost": 5
+        },
+        "guarded": {
+          "fixed": 0,
+          "lost": 5
+        }
+      },
+      "per_class": {
+        "6": {
+          "n": 6,
+          "joint": 6
+        },
+        "14": {
+          "n": 8,
+          "joint": 2
+        },
+        "20": {
+          "n": 6,
+          "joint": 1
+        }
+      },
+      "representative_joint": 4
+    },
+    "old448": {
+      "n": 20,
+      "top1": 12,
+      "joint": 12,
+      "threshold_025": {
+        "shown": 18,
+        "wrong": 6.0,
+        "wrong_or_misplaced": 6.0
+      },
+      "same_coverage": {
+        "app_v3_count": {
+          "shown": 17,
+          "wrong": 5.0,
+          "wrong_or_misplaced": 5.0
+        },
+        "base448_count": {
+          "shown": 17,
+          "wrong": 5.0,
+          "wrong_or_misplaced": 5.0
+        },
+        "80pct": {
+          "shown": 16,
+          "wrong": 5.0,
+          "wrong_or_misplaced": 5.0
+        }
+      },
+      "paired": {
+        "app640": {
+          "fixed": 7,
+          "lost": 0
+        },
+        "base448": {
+          "fixed": 3,
+          "lost": 0
+        },
+        "selective": {
+          "fixed": 0,
+          "lost": 2
+        },
+        "enriched": {
+          "fixed": 0,
+          "lost": 0
+        },
+        "camera": {
+          "fixed": 0,
+          "lost": 2
+        },
+        "guarded": {
+          "fixed": 0,
+          "lost": 2
+        }
+      },
+      "per_class": {
+        "6": {
+          "n": 6,
+          "joint": 6
+        },
+        "14": {
+          "n": 8,
+          "joint": 4
+        },
+        "20": {
+          "n": 6,
+          "joint": 2
+        }
+      },
+      "representative_joint": 6
+    },
+    "selective": {
+      "n": 20,
+      "top1": 14,
+      "joint": 14,
+      "threshold_025": {
+        "shown": 20,
+        "wrong": 6.0,
+        "wrong_or_misplaced": 6.0
+      },
+      "same_coverage": {
+        "app_v3_count": {
+          "shown": 17,
+          "wrong": 4.0,
+          "wrong_or_misplaced": 4.0
+        },
+        "base448_count": {
+          "shown": 17,
+          "wrong": 4.0,
+          "wrong_or_misplaced": 4.0
+        },
+        "80pct": {
+          "shown": 16,
+          "wrong": 4.0,
+          "wrong_or_misplaced": 4.0
+        }
+      },
+      "paired": {
+        "app640": {
+          "fixed": 9,
+          "lost": 0
+        },
+        "base448": {
+          "fixed": 5,
+          "lost": 0
+        },
+        "old448": {
+          "fixed": 2,
+          "lost": 0
+        },
+        "enriched": {
+          "fixed": 2,
+          "lost": 0
+        },
+        "camera": {
+          "fixed": 0,
+          "lost": 0
+        },
+        "guarded": {
+          "fixed": 0,
+          "lost": 0
+        }
+      },
+      "per_class": {
+        "6": {
+          "n": 6,
+          "joint": 6
+        },
+        "14": {
+          "n": 8,
+          "joint": 6
+        },
+        "20": {
+          "n": 6,
+          "joint": 2
+        }
+      },
+      "representative_joint": 7
+    },
+    "enriched": {
+      "n": 20,
+      "top1": 12,
+      "joint": 12,
+      "threshold_025": {
+        "shown": 18,
+        "wrong": 6.0,
+        "wrong_or_misplaced": 6.0
+      },
+      "same_coverage": {
+        "app_v3_count": {
+          "shown": 17,
+          "wrong": 6.0,
+          "wrong_or_misplaced": 6.0
+        },
+        "base448_count": {
+          "shown": 17,
+          "wrong": 6.0,
+          "wrong_or_misplaced": 6.0
+        },
+        "80pct": {
+          "shown": 16,
+          "wrong": 6.0,
+          "wrong_or_misplaced": 6.0
+        }
+      },
+      "paired": {
+        "app640": {
+          "fixed": 7,
+          "lost": 0
+        },
+        "base448": {
+          "fixed": 3,
+          "lost": 0
+        },
+        "old448": {
+          "fixed": 0,
+          "lost": 0
+        },
+        "selective": {
+          "fixed": 0,
+          "lost": 2
+        },
+        "camera": {
+          "fixed": 0,
+          "lost": 2
+        },
+        "guarded": {
+          "fixed": 0,
+          "lost": 2
+        }
+      },
+      "per_class": {
+        "6": {
+          "n": 6,
+          "joint": 6
+        },
+        "14": {
+          "n": 8,
+          "joint": 4
+        },
+        "20": {
+          "n": 6,
+          "joint": 2
+        }
+      },
+      "representative_joint": 6
+    },
+    "camera": {
+      "n": 20,
+      "top1": 14,
+      "joint": 14,
+      "threshold_025": {
+        "shown": 20,
+        "wrong": 6.0,
+        "wrong_or_misplaced": 6.0
+      },
+      "same_coverage": {
+        "app_v3_count": {
+          "shown": 17,
+          "wrong": 5.0,
+          "wrong_or_misplaced": 5.0
+        },
+        "base448_count": {
+          "shown": 17,
+          "wrong": 5.0,
+          "wrong_or_misplaced": 5.0
+        },
+        "80pct": {
+          "shown": 16,
+          "wrong": 4.0,
+          "wrong_or_misplaced": 4.0
+        }
+      },
+      "paired": {
+        "app640": {
+          "fixed": 9,
+          "lost": 0
+        },
+        "base448": {
+          "fixed": 5,
+          "lost": 0
+        },
+        "old448": {
+          "fixed": 2,
+          "lost": 0
+        },
+        "selective": {
+          "fixed": 0,
+          "lost": 0
+        },
+        "enriched": {
+          "fixed": 2,
+          "lost": 0
+        },
+        "guarded": {
+          "fixed": 0,
+          "lost": 0
+        }
+      },
+      "per_class": {
+        "6": {
+          "n": 6,
+          "joint": 6
+        },
+        "14": {
+          "n": 8,
+          "joint": 6
+        },
+        "20": {
+          "n": 6,
+          "joint": 2
+        }
+      },
+      "representative_joint": 7
+    },
+    "guarded": {
+      "n": 20,
+      "top1": 14,
+      "joint": 14,
+      "threshold_025": {
+        "shown": 20,
+        "wrong": 6.0,
+        "wrong_or_misplaced": 6.0
+      },
+      "same_coverage": {
+        "app_v3_count": {
+          "shown": 17,
+          "wrong": 4.0,
+          "wrong_or_misplaced": 4.0
+        },
+        "base448_count": {
+          "shown": 17,
+          "wrong": 4.0,
+          "wrong_or_misplaced": 4.0
+        },
+        "80pct": {
+          "shown": 16,
+          "wrong": 4.0,
+          "wrong_or_misplaced": 4.0
+        }
+      },
+      "paired": {
+        "app640": {
+          "fixed": 9,
+          "lost": 0
+        },
+        "base448": {
+          "fixed": 5,
+          "lost": 0
+        },
+        "old448": {
+          "fixed": 2,
+          "lost": 0
+        },
+        "selective": {
+          "fixed": 0,
+          "lost": 0
+        },
+        "enriched": {
+          "fixed": 2,
+          "lost": 0
+        },
+        "camera": {
+          "fixed": 0,
+          "lost": 0
+        }
+      },
+      "per_class": {
+        "6": {
+          "n": 6,
+          "joint": 6
+        },
+        "14": {
+          "n": 8,
+          "joint": 6
+        },
+        "20": {
+          "n": 6,
+          "joint": 2
+        }
+      },
+      "representative_joint": 7
+    }
+  },
+  "station": {
+    "app640": {
+      "n": 20,
+      "top1": 6,
+      "joint": 5,
+      "threshold_025": {
+        "shown": 17,
+        "wrong": 11.0,
+        "wrong_or_misplaced": 12.0
+      },
+      "same_coverage": {
+        "app_v3_count": {
+          "shown": 17,
+          "wrong": 11.0,
+          "wrong_or_misplaced": 12.0
+        },
+        "base448_count": {
+          "shown": 17,
+          "wrong": 11.0,
+          "wrong_or_misplaced": 12.0
+        },
+        "80pct": {
+          "shown": 16,
+          "wrong": 11.0,
+          "wrong_or_misplaced": 12.0
+        }
+      },
+      "paired": {
+        "base448": {
+          "fixed": 0,
+          "lost": 4
+        },
+        "old448": {
+          "fixed": 0,
+          "lost": 4
+        },
+        "selective": {
+          "fixed": 0,
+          "lost": 4
+        },
+        "enriched": {
+          "fixed": 0,
+          "lost": 4
+        },
+        "camera": {
+          "fixed": 0,
+          "lost": 3
+        },
+        "guarded": {
+          "fixed": 0,
+          "lost": 4
+        }
+      },
+      "per_class": {
+        "6": {
+          "n": 6,
+          "joint": 5
+        },
+        "14": {
+          "n": 8,
+          "joint": 0
+        },
+        "20": {
+          "n": 6,
+          "joint": 0
+        }
+      },
+      "representative_joint": 3
+    },
+    "base448": {
+      "n": 20,
+      "top1": 9,
+      "joint": 9,
+      "threshold_025": {
+        "shown": 17,
+        "wrong": 8.0,
+        "wrong_or_misplaced": 8.0
+      },
+      "same_coverage": {
+        "app_v3_count": {
+          "shown": 17,
+          "wrong": 8.0,
+          "wrong_or_misplaced": 8.0
+        },
+        "base448_count": {
+          "shown": 17,
+          "wrong": 8.0,
+          "wrong_or_misplaced": 8.0
+        },
+        "80pct": {
+          "shown": 16,
+          "wrong": 7.0,
+          "wrong_or_misplaced": 7.0
+        }
+      },
+      "paired": {
+        "app640": {
+          "fixed": 4,
+          "lost": 0
+        },
+        "old448": {
+          "fixed": 0,
+          "lost": 0
+        },
+        "selective": {
+          "fixed": 0,
+          "lost": 0
+        },
+        "enriched": {
+          "fixed": 0,
+          "lost": 0
+        },
+        "camera": {
+          "fixed": 1,
+          "lost": 0
+        },
+        "guarded": {
+          "fixed": 0,
+          "lost": 0
+        }
+      },
+      "per_class": {
+        "6": {
+          "n": 6,
+          "joint": 6
+        },
+        "14": {
+          "n": 8,
+          "joint": 2
+        },
+        "20": {
+          "n": 6,
+          "joint": 1
+        }
+      },
+      "representative_joint": 4
+    },
+    "old448": {
+      "n": 20,
+      "top1": 9,
+      "joint": 9,
+      "threshold_025": {
+        "shown": 19,
+        "wrong": 10.0,
+        "wrong_or_misplaced": 10.0
+      },
+      "same_coverage": {
+        "app_v3_count": {
+          "shown": 17,
+          "wrong": 9.0,
+          "wrong_or_misplaced": 9.0
+        },
+        "base448_count": {
+          "shown": 17,
+          "wrong": 9.0,
+          "wrong_or_misplaced": 9.0
+        },
+        "80pct": {
+          "shown": 16,
+          "wrong": 8.0,
+          "wrong_or_misplaced": 8.0
+        }
+      },
+      "paired": {
+        "app640": {
+          "fixed": 4,
+          "lost": 0
+        },
+        "base448": {
+          "fixed": 0,
+          "lost": 0
+        },
+        "selective": {
+          "fixed": 0,
+          "lost": 0
+        },
+        "enriched": {
+          "fixed": 0,
+          "lost": 0
+        },
+        "camera": {
+          "fixed": 1,
+          "lost": 0
+        },
+        "guarded": {
+          "fixed": 0,
+          "lost": 0
+        }
+      },
+      "per_class": {
+        "6": {
+          "n": 6,
+          "joint": 6
+        },
+        "14": {
+          "n": 8,
+          "joint": 2
+        },
+        "20": {
+          "n": 6,
+          "joint": 1
+        }
+      },
+      "representative_joint": 4
+    },
+    "selective": {
+      "n": 20,
+      "top1": 9,
+      "joint": 9,
+      "threshold_025": {
+        "shown": 17,
+        "wrong": 8.0,
+        "wrong_or_misplaced": 8.0
+      },
+      "same_coverage": {
+        "app_v3_count": {
+          "shown": 17,
+          "wrong": 8.0,
+          "wrong_or_misplaced": 8.0
+        },
+        "base448_count": {
+          "shown": 17,
+          "wrong": 8.0,
+          "wrong_or_misplaced": 8.0
+        },
+        "80pct": {
+          "shown": 16,
+          "wrong": 7.0,
+          "wrong_or_misplaced": 7.0
+        }
+      },
+      "paired": {
+        "app640": {
+          "fixed": 4,
+          "lost": 0
+        },
+        "base448": {
+          "fixed": 0,
+          "lost": 0
+        },
+        "old448": {
+          "fixed": 0,
+          "lost": 0
+        },
+        "enriched": {
+          "fixed": 0,
+          "lost": 0
+        },
+        "camera": {
+          "fixed": 1,
+          "lost": 0
+        },
+        "guarded": {
+          "fixed": 0,
+          "lost": 0
+        }
+      },
+      "per_class": {
+        "6": {
+          "n": 6,
+          "joint": 6
+        },
+        "14": {
+          "n": 8,
+          "joint": 2
+        },
+        "20": {
+          "n": 6,
+          "joint": 1
+        }
+      },
+      "representative_joint": 4
+    },
+    "enriched": {
+      "n": 20,
+      "top1": 9,
+      "joint": 9,
+      "threshold_025": {
+        "shown": 18,
+        "wrong": 9.0,
+        "wrong_or_misplaced": 9.0
+      },
+      "same_coverage": {
+        "app_v3_count": {
+          "shown": 17,
+          "wrong": 8.0,
+          "wrong_or_misplaced": 8.0
+        },
+        "base448_count": {
+          "shown": 17,
+          "wrong": 8.0,
+          "wrong_or_misplaced": 8.0
+        },
+        "80pct": {
+          "shown": 16,
+          "wrong": 7.0,
+          "wrong_or_misplaced": 7.0
+        }
+      },
+      "paired": {
+        "app640": {
+          "fixed": 4,
+          "lost": 0
+        },
+        "base448": {
+          "fixed": 0,
+          "lost": 0
+        },
+        "old448": {
+          "fixed": 0,
+          "lost": 0
+        },
+        "selective": {
+          "fixed": 0,
+          "lost": 0
+        },
+        "camera": {
+          "fixed": 1,
+          "lost": 0
+        },
+        "guarded": {
+          "fixed": 0,
+          "lost": 0
+        }
+      },
+      "per_class": {
+        "6": {
+          "n": 6,
+          "joint": 6
+        },
+        "14": {
+          "n": 8,
+          "joint": 2
+        },
+        "20": {
+          "n": 6,
+          "joint": 1
+        }
+      },
+      "representative_joint": 4
+    },
+    "camera": {
+      "n": 20,
+      "top1": 8,
+      "joint": 8,
+      "threshold_025": {
+        "shown": 18,
+        "wrong": 10.0,
+        "wrong_or_misplaced": 10.0
+      },
+      "same_coverage": {
+        "app_v3_count": {
+          "shown": 17,
+          "wrong": 9.0,
+          "wrong_or_misplaced": 9.0
+        },
+        "base448_count": {
+          "shown": 17,
+          "wrong": 9.0,
+          "wrong_or_misplaced": 9.0
+        },
+        "80pct": {
+          "shown": 16,
+          "wrong": 8.0,
+          "wrong_or_misplaced": 8.0
+        }
+      },
+      "paired": {
+        "app640": {
+          "fixed": 3,
+          "lost": 0
+        },
+        "base448": {
+          "fixed": 0,
+          "lost": 1
+        },
+        "old448": {
+          "fixed": 0,
+          "lost": 1
+        },
+        "selective": {
+          "fixed": 0,
+          "lost": 1
+        },
+        "enriched": {
+          "fixed": 0,
+          "lost": 1
+        },
+        "guarded": {
+          "fixed": 0,
+          "lost": 1
+        }
+      },
+      "per_class": {
+        "6": {
+          "n": 6,
+          "joint": 6
+        },
+        "14": {
+          "n": 8,
+          "joint": 2
+        },
+        "20": {
+          "n": 6,
+          "joint": 0
+        }
+      },
+      "representative_joint": 4
+    },
+    "guarded": {
+      "n": 20,
+      "top1": 9,
+      "joint": 9,
+      "threshold_025": {
+        "shown": 17,
+        "wrong": 8.0,
+        "wrong_or_misplaced": 8.0
+      },
+      "same_coverage": {
+        "app_v3_count": {
+          "shown": 17,
+          "wrong": 8.0,
+          "wrong_or_misplaced": 8.0
+        },
+        "base448_count": {
+          "shown": 17,
+          "wrong": 8.0,
+          "wrong_or_misplaced": 8.0
+        },
+        "80pct": {
+          "shown": 16,
+          "wrong": 7.0,
+          "wrong_or_misplaced": 7.0
+        }
+      },
+      "paired": {
+        "app640": {
+          "fixed": 4,
+          "lost": 0
+        },
+        "base448": {
+          "fixed": 0,
+          "lost": 0
+        },
+        "old448": {
+          "fixed": 0,
+          "lost": 0
+        },
+        "selective": {
+          "fixed": 0,
+          "lost": 0
+        },
+        "enriched": {
+          "fixed": 0,
+          "lost": 0
+        },
+        "camera": {
+          "fixed": 1,
+          "lost": 0
+        }
+      },
+      "per_class": {
+        "6": {
+          "n": 6,
+          "joint": 6
+        },
+        "14": {
+          "n": 8,
+          "joint": 2
+        },
+        "20": {
+          "n": 6,
+          "joint": 1
+        }
+      },
+      "representative_joint": 4
+    }
+  },
+  "internal_val": {
+    "app640": {
+      "n": 204,
+      "top1": 185,
+      "joint": 183,
+      "threshold_025": {
+        "shown": 202,
+        "wrong": 18.0,
+        "wrong_or_misplaced": 20.0
+      },
+      "same_coverage": {
+        "app_v3_count": {
+          "shown": 202,
+          "wrong": 18.0,
+          "wrong_or_misplaced": 20.0
+        },
+        "base448_count": {
+          "shown": 203,
+          "wrong": 18.0,
+          "wrong_or_misplaced": 20.0
+        },
+        "80pct": {
+          "shown": 163,
+          "wrong": 10.0,
+          "wrong_or_misplaced": 11.0
+        }
+      },
+      "paired": {
+        "base448": {
+          "fixed": 5,
+          "lost": 8
+        },
+        "old448": {
+          "fixed": 5,
+          "lost": 9
+        },
+        "selective": {
+          "fixed": 5,
+          "lost": 9
+        },
+        "enriched": {
+          "fixed": 5,
+          "lost": 9
+        },
+        "camera": {
+          "fixed": 6,
+          "lost": 9
+        },
+        "guarded": {
+          "fixed": 5,
+          "lost": 9
+        }
+      },
+      "per_class": {
+        "0": {
+          "n": 18,
+          "joint": 18
+        },
+        "1": {
+          "n": 8,
+          "joint": 8
+        },
+        "2": {
+          "n": 1,
+          "joint": 1
+        },
+        "3": {
+          "n": 5,
+          "joint": 5
+        },
+        "4": {
+          "n": 12,
+          "joint": 4
+        },
+        "5": {
+          "n": 6,
+          "joint": 6
+        },
+        "6": {
+          "n": 10,
+          "joint": 10
+        },
+        "7": {
+          "n": 13,
+          "joint": 10
+        },
+        "8": {
+          "n": 4,
+          "joint": 3
+        },
+        "9": {
+          "n": 10,
+          "joint": 10
+        },
+        "10": {
+          "n": 1,
+          "joint": 1
+        },
+        "11": {
+          "n": 2,
+          "joint": 2
+        },
+        "12": {
+          "n": 3,
+          "joint": 3
+        },
+        "13": {
+          "n": 11,
+          "joint": 11
+        },
+        "14": {
+          "n": 23,
+          "joint": 19
+        },
+        "15": {
+          "n": 5,
+          "joint": 3
+        },
+        "16": {
+          "n": 4,
+          "joint": 4
+        },
+        "17": {
+          "n": 8,
+          "joint": 7
+        },
+        "18": {
+          "n": 31,
+          "joint": 31
+        },
+        "19": {
+          "n": 3,
+          "joint": 3
+        },
+        "20": {
+          "n": 7,
+          "joint": 6
+        },
+        "21": {
+          "n": 1,
+          "joint": 0
+        },
+        "22": {
+          "n": 4,
+          "joint": 4
+        },
+        "23": {
+          "n": 7,
+          "joint": 7
+        },
+        "24": {
+          "n": 4,
+          "joint": 4
+        },
+        "25": {
+          "n": 3,
+          "joint": 3
+        }
+      }
+    },
+    "base448": {
+      "n": 204,
+      "top1": 189,
+      "joint": 186,
+      "threshold_025": {
+        "shown": 203,
+        "wrong": 15.0,
+        "wrong_or_misplaced": 18.0
+      },
+      "same_coverage": {
+        "app_v3_count": {
+          "shown": 202,
+          "wrong": 14.0,
+          "wrong_or_misplaced": 17.0
+        },
+        "base448_count": {
+          "shown": 203,
+          "wrong": 15.0,
+          "wrong_or_misplaced": 18.0
+        },
+        "80pct": {
+          "shown": 163,
+          "wrong": 5.0,
+          "wrong_or_misplaced": 6.0
+        }
+      },
+      "paired": {
+        "app640": {
+          "fixed": 8,
+          "lost": 5
+        },
+        "old448": {
+          "fixed": 0,
+          "lost": 1
+        },
+        "selective": {
+          "fixed": 0,
+          "lost": 1
+        },
+        "enriched": {
+          "fixed": 0,
+          "lost": 1
+        },
+        "camera": {
+          "fixed": 1,
+          "lost": 1
+        },
+        "guarded": {
+          "fixed": 0,
+          "lost": 1
+        }
+      },
+      "per_class": {
+        "0": {
+          "n": 18,
+          "joint": 18
+        },
+        "1": {
+          "n": 8,
+          "joint": 7
+        },
+        "2": {
+          "n": 1,
+          "joint": 1
+        },
+        "3": {
+          "n": 5,
+          "joint": 5
+        },
+        "4": {
+          "n": 12,
+          "joint": 7
+        },
+        "5": {
+          "n": 6,
+          "joint": 6
+        },
+        "6": {
+          "n": 10,
+          "joint": 9
+        },
+        "7": {
+          "n": 13,
+          "joint": 10
+        },
+        "8": {
+          "n": 4,
+          "joint": 3
+        },
+        "9": {
+          "n": 10,
+          "joint": 10
+        },
+        "10": {
+          "n": 1,
+          "joint": 1
+        },
+        "11": {
+          "n": 2,
+          "joint": 2
+        },
+        "12": {
+          "n": 3,
+          "joint": 3
+        },
+        "13": {
+          "n": 11,
+          "joint": 10
+        },
+        "14": {
+          "n": 23,
+          "joint": 21
+        },
+        "15": {
+          "n": 5,
+          "joint": 3
+        },
+        "16": {
+          "n": 4,
+          "joint": 4
+        },
+        "17": {
+          "n": 8,
+          "joint": 8
+        },
+        "18": {
+          "n": 31,
+          "joint": 30
+        },
+        "19": {
+          "n": 3,
+          "joint": 3
+        },
+        "20": {
+          "n": 7,
+          "joint": 7
+        },
+        "21": {
+          "n": 1,
+          "joint": 0
+        },
+        "22": {
+          "n": 4,
+          "joint": 4
+        },
+        "23": {
+          "n": 7,
+          "joint": 7
+        },
+        "24": {
+          "n": 4,
+          "joint": 4
+        },
+        "25": {
+          "n": 3,
+          "joint": 3
+        }
+      }
+    },
+    "old448": {
+      "n": 204,
+      "top1": 190,
+      "joint": 187,
+      "threshold_025": {
+        "shown": 203,
+        "wrong": 14.0,
+        "wrong_or_misplaced": 17.0
+      },
+      "same_coverage": {
+        "app_v3_count": {
+          "shown": 202,
+          "wrong": 13.0,
+          "wrong_or_misplaced": 16.0
+        },
+        "base448_count": {
+          "shown": 203,
+          "wrong": 14.0,
+          "wrong_or_misplaced": 17.0
+        },
+        "80pct": {
+          "shown": 163,
+          "wrong": 3.0,
+          "wrong_or_misplaced": 4.0
+        }
+      },
+      "paired": {
+        "app640": {
+          "fixed": 9,
+          "lost": 5
+        },
+        "base448": {
+          "fixed": 1,
+          "lost": 0
+        },
+        "selective": {
+          "fixed": 0,
+          "lost": 0
+        },
+        "enriched": {
+          "fixed": 0,
+          "lost": 0
+        },
+        "camera": {
+          "fixed": 1,
+          "lost": 0
+        },
+        "guarded": {
+          "fixed": 0,
+          "lost": 0
+        }
+      },
+      "per_class": {
+        "0": {
+          "n": 18,
+          "joint": 18
+        },
+        "1": {
+          "n": 8,
+          "joint": 7
+        },
+        "2": {
+          "n": 1,
+          "joint": 1
+        },
+        "3": {
+          "n": 5,
+          "joint": 5
+        },
+        "4": {
+          "n": 12,
+          "joint": 8
+        },
+        "5": {
+          "n": 6,
+          "joint": 6
+        },
+        "6": {
+          "n": 10,
+          "joint": 9
+        },
+        "7": {
+          "n": 13,
+          "joint": 10
+        },
+        "8": {
+          "n": 4,
+          "joint": 3
+        },
+        "9": {
+          "n": 10,
+          "joint": 10
+        },
+        "10": {
+          "n": 1,
+          "joint": 1
+        },
+        "11": {
+          "n": 2,
+          "joint": 2
+        },
+        "12": {
+          "n": 3,
+          "joint": 3
+        },
+        "13": {
+          "n": 11,
+          "joint": 10
+        },
+        "14": {
+          "n": 23,
+          "joint": 21
+        },
+        "15": {
+          "n": 5,
+          "joint": 3
+        },
+        "16": {
+          "n": 4,
+          "joint": 4
+        },
+        "17": {
+          "n": 8,
+          "joint": 8
+        },
+        "18": {
+          "n": 31,
+          "joint": 30
+        },
+        "19": {
+          "n": 3,
+          "joint": 3
+        },
+        "20": {
+          "n": 7,
+          "joint": 7
+        },
+        "21": {
+          "n": 1,
+          "joint": 0
+        },
+        "22": {
+          "n": 4,
+          "joint": 4
+        },
+        "23": {
+          "n": 7,
+          "joint": 7
+        },
+        "24": {
+          "n": 4,
+          "joint": 4
+        },
+        "25": {
+          "n": 3,
+          "joint": 3
+        }
+      }
+    },
+    "selective": {
+      "n": 204,
+      "top1": 190,
+      "joint": 187,
+      "threshold_025": {
+        "shown": 203,
+        "wrong": 14.0,
+        "wrong_or_misplaced": 17.0
+      },
+      "same_coverage": {
+        "app_v3_count": {
+          "shown": 202,
+          "wrong": 13.0,
+          "wrong_or_misplaced": 16.0
+        },
+        "base448_count": {
+          "shown": 203,
+          "wrong": 14.0,
+          "wrong_or_misplaced": 17.0
+        },
+        "80pct": {
+          "shown": 163,
+          "wrong": 4.0,
+          "wrong_or_misplaced": 5.0
+        }
+      },
+      "paired": {
+        "app640": {
+          "fixed": 9,
+          "lost": 5
+        },
+        "base448": {
+          "fixed": 1,
+          "lost": 0
+        },
+        "old448": {
+          "fixed": 0,
+          "lost": 0
+        },
+        "enriched": {
+          "fixed": 0,
+          "lost": 0
+        },
+        "camera": {
+          "fixed": 1,
+          "lost": 0
+        },
+        "guarded": {
+          "fixed": 0,
+          "lost": 0
+        }
+      },
+      "per_class": {
+        "0": {
+          "n": 18,
+          "joint": 18
+        },
+        "1": {
+          "n": 8,
+          "joint": 7
+        },
+        "2": {
+          "n": 1,
+          "joint": 1
+        },
+        "3": {
+          "n": 5,
+          "joint": 5
+        },
+        "4": {
+          "n": 12,
+          "joint": 8
+        },
+        "5": {
+          "n": 6,
+          "joint": 6
+        },
+        "6": {
+          "n": 10,
+          "joint": 9
+        },
+        "7": {
+          "n": 13,
+          "joint": 10
+        },
+        "8": {
+          "n": 4,
+          "joint": 3
+        },
+        "9": {
+          "n": 10,
+          "joint": 10
+        },
+        "10": {
+          "n": 1,
+          "joint": 1
+        },
+        "11": {
+          "n": 2,
+          "joint": 2
+        },
+        "12": {
+          "n": 3,
+          "joint": 3
+        },
+        "13": {
+          "n": 11,
+          "joint": 10
+        },
+        "14": {
+          "n": 23,
+          "joint": 21
+        },
+        "15": {
+          "n": 5,
+          "joint": 3
+        },
+        "16": {
+          "n": 4,
+          "joint": 4
+        },
+        "17": {
+          "n": 8,
+          "joint": 8
+        },
+        "18": {
+          "n": 31,
+          "joint": 30
+        },
+        "19": {
+          "n": 3,
+          "joint": 3
+        },
+        "20": {
+          "n": 7,
+          "joint": 7
+        },
+        "21": {
+          "n": 1,
+          "joint": 0
+        },
+        "22": {
+          "n": 4,
+          "joint": 4
+        },
+        "23": {
+          "n": 7,
+          "joint": 7
+        },
+        "24": {
+          "n": 4,
+          "joint": 4
+        },
+        "25": {
+          "n": 3,
+          "joint": 3
+        }
+      }
+    },
+    "enriched": {
+      "n": 204,
+      "top1": 190,
+      "joint": 187,
+      "threshold_025": {
+        "shown": 203,
+        "wrong": 14.0,
+        "wrong_or_misplaced": 17.0
+      },
+      "same_coverage": {
+        "app_v3_count": {
+          "shown": 202,
+          "wrong": 13.0,
+          "wrong_or_misplaced": 16.0
+        },
+        "base448_count": {
+          "shown": 203,
+          "wrong": 14.0,
+          "wrong_or_misplaced": 17.0
+        },
+        "80pct": {
+          "shown": 163,
+          "wrong": 5.0,
+          "wrong_or_misplaced": 6.0
+        }
+      },
+      "paired": {
+        "app640": {
+          "fixed": 9,
+          "lost": 5
+        },
+        "base448": {
+          "fixed": 1,
+          "lost": 0
+        },
+        "old448": {
+          "fixed": 0,
+          "lost": 0
+        },
+        "selective": {
+          "fixed": 0,
+          "lost": 0
+        },
+        "camera": {
+          "fixed": 1,
+          "lost": 0
+        },
+        "guarded": {
+          "fixed": 0,
+          "lost": 0
+        }
+      },
+      "per_class": {
+        "0": {
+          "n": 18,
+          "joint": 18
+        },
+        "1": {
+          "n": 8,
+          "joint": 7
+        },
+        "2": {
+          "n": 1,
+          "joint": 1
+        },
+        "3": {
+          "n": 5,
+          "joint": 5
+        },
+        "4": {
+          "n": 12,
+          "joint": 8
+        },
+        "5": {
+          "n": 6,
+          "joint": 6
+        },
+        "6": {
+          "n": 10,
+          "joint": 9
+        },
+        "7": {
+          "n": 13,
+          "joint": 10
+        },
+        "8": {
+          "n": 4,
+          "joint": 3
+        },
+        "9": {
+          "n": 10,
+          "joint": 10
+        },
+        "10": {
+          "n": 1,
+          "joint": 1
+        },
+        "11": {
+          "n": 2,
+          "joint": 2
+        },
+        "12": {
+          "n": 3,
+          "joint": 3
+        },
+        "13": {
+          "n": 11,
+          "joint": 10
+        },
+        "14": {
+          "n": 23,
+          "joint": 21
+        },
+        "15": {
+          "n": 5,
+          "joint": 3
+        },
+        "16": {
+          "n": 4,
+          "joint": 4
+        },
+        "17": {
+          "n": 8,
+          "joint": 8
+        },
+        "18": {
+          "n": 31,
+          "joint": 30
+        },
+        "19": {
+          "n": 3,
+          "joint": 3
+        },
+        "20": {
+          "n": 7,
+          "joint": 7
+        },
+        "21": {
+          "n": 1,
+          "joint": 0
+        },
+        "22": {
+          "n": 4,
+          "joint": 4
+        },
+        "23": {
+          "n": 7,
+          "joint": 7
+        },
+        "24": {
+          "n": 4,
+          "joint": 4
+        },
+        "25": {
+          "n": 3,
+          "joint": 3
+        }
+      }
+    },
+    "camera": {
+      "n": 204,
+      "top1": 189,
+      "joint": 186,
+      "threshold_025": {
+        "shown": 203,
+        "wrong": 15.0,
+        "wrong_or_misplaced": 18.0
+      },
+      "same_coverage": {
+        "app_v3_count": {
+          "shown": 202,
+          "wrong": 14.0,
+          "wrong_or_misplaced": 17.0
+        },
+        "base448_count": {
+          "shown": 203,
+          "wrong": 15.0,
+          "wrong_or_misplaced": 18.0
+        },
+        "80pct": {
+          "shown": 163,
+          "wrong": 3.0,
+          "wrong_or_misplaced": 4.0
+        }
+      },
+      "paired": {
+        "app640": {
+          "fixed": 9,
+          "lost": 6
+        },
+        "base448": {
+          "fixed": 1,
+          "lost": 1
+        },
+        "old448": {
+          "fixed": 0,
+          "lost": 1
+        },
+        "selective": {
+          "fixed": 0,
+          "lost": 1
+        },
+        "enriched": {
+          "fixed": 0,
+          "lost": 1
+        },
+        "guarded": {
+          "fixed": 0,
+          "lost": 1
+        }
+      },
+      "per_class": {
+        "0": {
+          "n": 18,
+          "joint": 18
+        },
+        "1": {
+          "n": 8,
+          "joint": 7
+        },
+        "2": {
+          "n": 1,
+          "joint": 1
+        },
+        "3": {
+          "n": 5,
+          "joint": 5
+        },
+        "4": {
+          "n": 12,
+          "joint": 8
+        },
+        "5": {
+          "n": 6,
+          "joint": 6
+        },
+        "6": {
+          "n": 10,
+          "joint": 9
+        },
+        "7": {
+          "n": 13,
+          "joint": 10
+        },
+        "8": {
+          "n": 4,
+          "joint": 3
+        },
+        "9": {
+          "n": 10,
+          "joint": 10
+        },
+        "10": {
+          "n": 1,
+          "joint": 1
+        },
+        "11": {
+          "n": 2,
+          "joint": 2
+        },
+        "12": {
+          "n": 3,
+          "joint": 3
+        },
+        "13": {
+          "n": 11,
+          "joint": 10
+        },
+        "14": {
+          "n": 23,
+          "joint": 21
+        },
+        "15": {
+          "n": 5,
+          "joint": 3
+        },
+        "16": {
+          "n": 4,
+          "joint": 4
+        },
+        "17": {
+          "n": 8,
+          "joint": 8
+        },
+        "18": {
+          "n": 31,
+          "joint": 29
+        },
+        "19": {
+          "n": 3,
+          "joint": 3
+        },
+        "20": {
+          "n": 7,
+          "joint": 7
+        },
+        "21": {
+          "n": 1,
+          "joint": 0
+        },
+        "22": {
+          "n": 4,
+          "joint": 4
+        },
+        "23": {
+          "n": 7,
+          "joint": 7
+        },
+        "24": {
+          "n": 4,
+          "joint": 4
+        },
+        "25": {
+          "n": 3,
+          "joint": 3
+        }
+      }
+    },
+    "guarded": {
+      "n": 204,
+      "top1": 190,
+      "joint": 187,
+      "threshold_025": {
+        "shown": 203,
+        "wrong": 14.0,
+        "wrong_or_misplaced": 17.0
+      },
+      "same_coverage": {
+        "app_v3_count": {
+          "shown": 202,
+          "wrong": 13.0,
+          "wrong_or_misplaced": 16.0
+        },
+        "base448_count": {
+          "shown": 203,
+          "wrong": 14.0,
+          "wrong_or_misplaced": 17.0
+        },
+        "80pct": {
+          "shown": 163,
+          "wrong": 4.0,
+          "wrong_or_misplaced": 5.0
+        }
+      },
+      "paired": {
+        "app640": {
+          "fixed": 9,
+          "lost": 5
+        },
+        "base448": {
+          "fixed": 1,
+          "lost": 0
+        },
+        "old448": {
+          "fixed": 0,
+          "lost": 0
+        },
+        "selective": {
+          "fixed": 0,
+          "lost": 0
+        },
+        "enriched": {
+          "fixed": 0,
+          "lost": 0
+        },
+        "camera": {
+          "fixed": 1,
+          "lost": 0
+        }
+      },
+      "per_class": {
+        "0": {
+          "n": 18,
+          "joint": 18
+        },
+        "1": {
+          "n": 8,
+          "joint": 7
+        },
+        "2": {
+          "n": 1,
+          "joint": 1
+        },
+        "3": {
+          "n": 5,
+          "joint": 5
+        },
+        "4": {
+          "n": 12,
+          "joint": 8
+        },
+        "5": {
+          "n": 6,
+          "joint": 6
+        },
+        "6": {
+          "n": 10,
+          "joint": 9
+        },
+        "7": {
+          "n": 13,
+          "joint": 10
+        },
+        "8": {
+          "n": 4,
+          "joint": 3
+        },
+        "9": {
+          "n": 10,
+          "joint": 10
+        },
+        "10": {
+          "n": 1,
+          "joint": 1
+        },
+        "11": {
+          "n": 2,
+          "joint": 2
+        },
+        "12": {
+          "n": 3,
+          "joint": 3
+        },
+        "13": {
+          "n": 11,
+          "joint": 10
+        },
+        "14": {
+          "n": 23,
+          "joint": 21
+        },
+        "15": {
+          "n": 5,
+          "joint": 3
+        },
+        "16": {
+          "n": 4,
+          "joint": 4
+        },
+        "17": {
+          "n": 8,
+          "joint": 8
+        },
+        "18": {
+          "n": 31,
+          "joint": 30
+        },
+        "19": {
+          "n": 3,
+          "joint": 3
+        },
+        "20": {
+          "n": 7,
+          "joint": 7
+        },
+        "21": {
+          "n": 1,
+          "joint": 0
+        },
+        "22": {
+          "n": 4,
+          "joint": 4
+        },
+        "23": {
+          "n": 7,
+          "joint": 7
+        },
+        "24": {
+          "n": 4,
+          "joint": 4
+        },
+        "25": {
+          "n": 3,
+          "joint": 3
+        }
+      }
+    }
+  }
+}

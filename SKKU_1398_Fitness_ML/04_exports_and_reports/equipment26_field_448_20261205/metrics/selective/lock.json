@@ -1,0 +1,8 @@
+{
+  "method": "guarded",
+  "path": "result/equipment26_v4_selective_448.tflite",
+  "sha256": "fbab3da47794d05bc12f64772a920e3347e560f4f70e7891156975bbcd8e16da",
+  "bytes": 10673216,
+  "base_weights_unchanged": true,
+  "refit_matches_released_v4": true
+}

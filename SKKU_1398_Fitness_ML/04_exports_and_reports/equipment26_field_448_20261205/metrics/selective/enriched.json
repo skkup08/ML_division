@@ -1,0 +1,204 @@
+{
+  "all": {
+    "settings": [
+      {
+        "fold": 0,
+        "offset": 0.35,
+        "scale": 0.5,
+        "validation": {
+          "n": 204,
+          "top1": 190,
+          "top3": 202,
+          "joint": 187,
+          "correct_shown": 189,
+          "wrong_shown": 14,
+          "abstain": 1,
+          "joint_shown": 186,
+          "chest_to_shoulder": 4,
+          "shoulder_to_chest": 0,
+          "leg_to_extension": 1,
+          "chest_joint": 8,
+          "leg_joint": 21
+        }
+      }
+    ]
+  },
+  "station": {
+    "settings": [
+      {
+        "fold": 1,
+        "offset": 0.35,
+        "scale": 0.5,
+        "validation": {
+          "n": 204,
+          "top1": 190,
+          "top3": 202,
+          "joint": 187,
+          "correct_shown": 189,
+          "wrong_shown": 14,
+          "abstain": 1,
+          "joint_shown": 186,
+          "chest_to_shoulder": 4,
+          "shoulder_to_chest": 0,
+          "leg_to_extension": 1,
+          "chest_joint": 8,
+          "leg_joint": 21
+        }
+      },
+      {
+        "fold": 2,
+        "offset": 0.35,
+        "scale": 0.5,
+        "validation": {
+          "n": 204,
+          "top1": 190,
+          "top3": 202,
+          "joint": 187,
+          "correct_shown": 189,
+          "wrong_shown": 14,
+          "abstain": 1,
+          "joint_shown": 186,
+          "chest_to_shoulder": 4,
+          "shoulder_to_chest": 0,
+          "leg_to_extension": 1,
+          "chest_joint": 8,
+          "leg_joint": 21
+        }
+      },
+      {
+        "fold": 3,
+        "offset": 0.35,
+        "scale": 0.5,
+        "validation": {
+          "n": 204,
+          "top1": 190,
+          "top3": 202,
+          "joint": 187,
+          "correct_shown": 189,
+          "wrong_shown": 14,
+          "abstain": 1,
+          "joint_shown": 186,
+          "chest_to_shoulder": 4,
+          "shoulder_to_chest": 0,
+          "leg_to_extension": 1,
+          "chest_joint": 8,
+          "leg_joint": 21
+        }
+      }
+    ],
+    "heldout": {
+      "n": 20,
+      "top1": 9,
+      "top3": 14,
+      "joint": 9,
+      "correct_shown": 9,
+      "wrong_shown": 9,
+      "abstain": 2,
+      "joint_shown": 9,
+      "chest_to_shoulder": 0,
+      "shoulder_to_chest": 0,
+      "leg_to_extension": 2,
+      "chest_joint": 0,
+      "leg_joint": 2
+    }
+  },
+  "views": {
+    "settings": [
+      {
+        "fold": 0,
+        "offset": 0.35,
+        "scale": 0.5,
+        "validation": {
+          "n": 204,
+          "top1": 190,
+          "top3": 202,
+          "joint": 187,
+          "correct_shown": 189,
+          "wrong_shown": 14,
+          "abstain": 1,
+          "joint_shown": 186,
+          "chest_to_shoulder": 4,
+          "shoulder_to_chest": 0,
+          "leg_to_extension": 1,
+          "chest_joint": 8,
+          "leg_joint": 21
+        }
+      },
+      {
+        "fold": 1,
+        "offset": 0.35,
+        "scale": 0.5,
+        "validation": {
+          "n": 204,
+          "top1": 190,
+          "top3": 202,
+          "joint": 187,
+          "correct_shown": 189,
+          "wrong_shown": 14,
+          "abstain": 1,
+          "joint_shown": 186,
+          "chest_to_shoulder": 4,
+          "shoulder_to_chest": 0,
+          "leg_to_extension": 1,
+          "chest_joint": 8,
+          "leg_joint": 21
+        }
+      },
+      {
+        "fold": 2,
+        "offset": 0.35,
+        "scale": 0.5,
+        "validation": {
+          "n": 204,
+          "top1": 190,
+          "top3": 202,
+          "joint": 187,
+          "correct_shown": 189,
+          "wrong_shown": 14,
+          "abstain": 1,
+          "joint_shown": 186,
+          "chest_to_shoulder": 4,
+          "shoulder_to_chest": 0,
+          "leg_to_extension": 1,
+          "chest_joint": 8,
+          "leg_joint": 21
+        }
+      },
+      {
+        "fold": 3,
+        "offset": 0.35,
+        "scale": 0.5,
+        "validation": {
+          "n": 204,
+          "top1": 190,
+          "top3": 202,
+          "joint": 187,
+          "correct_shown": 189,
+          "wrong_shown": 14,
+          "abstain": 1,
+          "joint_shown": 186,
+          "chest_to_shoulder": 4,
+          "shoulder_to_chest": 0,
+          "leg_to_extension": 1,
+          "chest_joint": 8,
+          "leg_joint": 21
+        }
+      }
+    ],
+    "heldout": {
+      "n": 20,
+      "top1": 12,
+      "top3": 18,
+      "joint": 12,
+      "correct_shown": 12,
+      "wrong_shown": 6,
+      "abstain": 2,
+      "joint_shown": 12,
+      "chest_to_shoulder": 0,
+      "shoulder_to_chest": 0,
+      "leg_to_extension": 1,
+      "chest_joint": 0,
+      "leg_joint": 4
+    }
+  }
+}

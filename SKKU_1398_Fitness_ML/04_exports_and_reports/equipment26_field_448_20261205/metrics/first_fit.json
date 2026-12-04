@@ -1,0 +1,316 @@
+{
+  "winner": {
+    "seed": 1399,
+    "fold": 0,
+    "trial": false,
+    "train_count": 44,
+    "epoch": 5,
+    "val": {
+      "n": 204,
+      "top1": 187,
+      "top3": 197,
+      "joint": 184,
+      "correct_shown": 186,
+      "wrong_shown": 17,
+      "abstain": 1,
+      "joint_shown": 183,
+      "chest_to_shoulder": 4,
+      "shoulder_to_chest": 0,
+      "leg_to_extension": 2,
+      "chest_joint": 6,
+      "leg_joint": 20
+    },
+    "history": [
+      {
+        "epoch": 5,
+        "val": {
+          "n": 204,
+          "top1": 187,
+          "top3": 197,
+          "joint": 184,
+          "correct_shown": 186,
+          "wrong_shown": 17,
+          "abstain": 1,
+          "joint_shown": 183,
+          "chest_to_shoulder": 4,
+          "shoulder_to_chest": 0,
+          "leg_to_extension": 2,
+          "chest_joint": 6,
+          "leg_joint": 20
+        }
+      },
+      {
+        "epoch": 10,
+        "val": {
+          "n": 204,
+          "top1": 186,
+          "top3": 198,
+          "joint": 183,
+          "correct_shown": 185,
+          "wrong_shown": 17,
+          "abstain": 2,
+          "joint_shown": 182,
+          "chest_to_shoulder": 4,
+          "shoulder_to_chest": 0,
+          "leg_to_extension": 2,
+          "chest_joint": 6,
+          "leg_joint": 20
+        }
+      },
+      {
+        "epoch": 20,
+        "val": {
+          "n": 204,
+          "top1": 185,
+          "top3": 199,
+          "joint": 182,
+          "correct_shown": 184,
+          "wrong_shown": 18,
+          "abstain": 2,
+          "joint_shown": 181,
+          "chest_to_shoulder": 4,
+          "shoulder_to_chest": 0,
+          "leg_to_extension": 2,
+          "chest_joint": 6,
+          "leg_joint": 20
+        }
+      }
+    ]
+  },
+  "runs": [
+    {
+      "seed": 1398,
+      "fold": 0,
+      "trial": false,
+      "train_count": 44,
+      "epoch": 5,
+      "val": {
+        "n": 204,
+        "top1": 186,
+        "top3": 198,
+        "joint": 183,
+        "correct_shown": 185,
+        "wrong_shown": 17,
+        "abstain": 2,
+        "joint_shown": 182,
+        "chest_to_shoulder": 4,
+        "shoulder_to_chest": 0,
+        "leg_to_extension": 2,
+        "chest_joint": 6,
+        "leg_joint": 20
+      },
+      "history": [
+        {
+          "epoch": 5,
+          "val": {
+            "n": 204,
+            "top1": 186,
+            "top3": 198,
+            "joint": 183,
+            "correct_shown": 185,
+            "wrong_shown": 17,
+            "abstain": 2,
+            "joint_shown": 182,
+            "chest_to_shoulder": 4,
+            "shoulder_to_chest": 0,
+            "leg_to_extension": 2,
+            "chest_joint": 6,
+            "leg_joint": 20
+          }
+        },
+        {
+          "epoch": 10,
+          "val": {
+            "n": 204,
+            "top1": 186,
+            "top3": 198,
+            "joint": 183,
+            "correct_shown": 185,
+            "wrong_shown": 17,
+            "abstain": 2,
+            "joint_shown": 182,
+            "chest_to_shoulder": 4,
+            "shoulder_to_chest": 0,
+            "leg_to_extension": 2,
+            "chest_joint": 6,
+            "leg_joint": 20
+          }
+        },
+        {
+          "epoch": 20,
+          "val": {
+            "n": 204,
+            "top1": 185,
+            "top3": 198,
+            "joint": 182,
+            "correct_shown": 184,
+            "wrong_shown": 18,
+            "abstain": 2,
+            "joint_shown": 181,
+            "chest_to_shoulder": 4,
+            "shoulder_to_chest": 0,
+            "leg_to_extension": 2,
+            "chest_joint": 6,
+            "leg_joint": 20
+          }
+        }
+      ]
+    },
+    {
+      "seed": 1399,
+      "fold": 0,
+      "trial": false,
+      "train_count": 44,
+      "epoch": 5,
+      "val": {
+        "n": 204,
+        "top1": 187,
+        "top3": 197,
+        "joint": 184,
+        "correct_shown": 186,
+        "wrong_shown": 17,
+        "abstain": 1,
+        "joint_shown": 183,
+        "chest_to_shoulder": 4,
+        "shoulder_to_chest": 0,
+        "leg_to_extension": 2,
+        "chest_joint": 6,
+        "leg_joint": 20
+      },
+      "history": [
+        {
+          "epoch": 5,
+          "val": {
+            "n": 204,
+            "top1": 187,
+            "top3": 197,
+            "joint": 184,
+            "correct_shown": 186,
+            "wrong_shown": 17,
+            "abstain": 1,
+            "joint_shown": 183,
+            "chest_to_shoulder": 4,
+            "shoulder_to_chest": 0,
+            "leg_to_extension": 2,
+            "chest_joint": 6,
+            "leg_joint": 20
+          }
+        },
+        {
+          "epoch": 10,
+          "val": {
+            "n": 204,
+            "top1": 186,
+            "top3": 198,
+            "joint": 183,
+            "correct_shown": 185,
+            "wrong_shown": 17,
+            "abstain": 2,
+            "joint_shown": 182,
+            "chest_to_shoulder": 4,
+            "shoulder_to_chest": 0,
+            "leg_to_extension": 2,
+            "chest_joint": 6,
+            "leg_joint": 20
+          }
+        },
+        {
+          "epoch": 20,
+          "val": {
+            "n": 204,
+            "top1": 185,
+            "top3": 199,
+            "joint": 182,
+            "correct_shown": 184,
+            "wrong_shown": 18,
+            "abstain": 2,
+            "joint_shown": 181,
+            "chest_to_shoulder": 4,
+            "shoulder_to_chest": 0,
+            "leg_to_extension": 2,
+            "chest_joint": 6,
+            "leg_joint": 20
+          }
+        }
+      ]
+    },
+    {
+      "seed": 1400,
+      "fold": 0,
+      "trial": false,
+      "train_count": 44,
+      "epoch": 10,
+      "val": {
+        "n": 204,
+        "top1": 186,
+        "top3": 198,
+        "joint": 183,
+        "correct_shown": 185,
+        "wrong_shown": 17,
+        "abstain": 2,
+        "joint_shown": 182,
+        "chest_to_shoulder": 4,
+        "shoulder_to_chest": 0,
+        "leg_to_extension": 2,
+        "chest_joint": 6,
+        "leg_joint": 20
+      },
+      "history": [
+        {
+          "epoch": 5,
+          "val": {
+            "n": 204,
+            "top1": 186,
+            "top3": 197,
+            "joint": 183,
+            "correct_shown": 185,
+            "wrong_shown": 18,
+            "abstain": 1,
+            "joint_shown": 182,
+            "chest_to_shoulder": 4,
+            "shoulder_to_chest": 0,
+            "leg_to_extension": 2,
+            "chest_joint": 6,
+            "leg_joint": 20
+          }
+        },
+        {
+          "epoch": 10,
+          "val": {
+            "n": 204,
+            "top1": 186,
+            "top3": 198,
+            "joint": 183,
+            "correct_shown": 185,
+            "wrong_shown": 17,
+            "abstain": 2,
+            "joint_shown": 182,
+            "chest_to_shoulder": 4,
+            "shoulder_to_chest": 0,
+            "leg_to_extension": 2,
+            "chest_joint": 6,
+            "leg_joint": 20
+          }
+        },
+        {
+          "epoch": 20,
+          "val": {
+            "n": 204,
+            "top1": 185,
+            "top3": 198,
+            "joint": 182,
+            "correct_shown": 184,
+            "wrong_shown": 18,
+            "abstain": 2,
+            "joint_shown": 181,
+            "chest_to_shoulder": 4,
+            "shoulder_to_chest": 0,
+            "leg_to_extension": 2,
+            "chest_joint": 6,
+            "leg_joint": 20
+          }
+        }
+      ]
+    }
+  ]
+}

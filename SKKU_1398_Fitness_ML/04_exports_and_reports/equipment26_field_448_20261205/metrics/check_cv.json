@@ -1,0 +1,12 @@
+{
+  "station": {
+    "n": 20,
+    "max_score_error": 3.5762786865234375e-07,
+    "counts_equal": true
+  },
+  "views": {
+    "n": 20,
+    "max_score_error": 3.5762786865234375e-07,
+    "counts_equal": true
+  }
+}

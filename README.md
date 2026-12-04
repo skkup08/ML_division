@@ -4,6 +4,8 @@
 
 [사진과 라벨 보기](#03-데이터-구축과-라벨링) · [실패 사례 읽기](#06-실제-사용에서-드러난-어려움) · [앱용 모델과 실행 예제](#08-모바일-연동)
 
+[12월 5일 센터 사진으로 다시 학습한 모델과 결과](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_field_448_20261205/README.md) · 현장 테스트용입니다. 앱용 권장 모델은 유지합니다.
+
 ## 01 프로젝트 목표
 
 한 사진에 기구가 여럿 보일 때 사용자가 알고 싶은 것은 대개 그중 한 대의 이름입니다. 그래서 두 가지를 따로 확인했습니다. **모델이 기구의 위치를 찾았는가? 앱이 첫 번째로 보여줄 이름이 맞는가?** 이 두 질문에 대한 답이 달랐고, 그 차이가 앱용 모델을 고르는 기준이 됐습니다.
@@ -69,7 +71,8 @@ flowchart TD
     A["첫 26종 모델 · v1"] --> B["11월 1일 · v2"]
     B --> C["6종 보강 · 11월 29일 재제작본"]
     B --> D["회전 증강 후보"]
-    C --> E["12월 4일 · 센터 사진 추가 학습"]
+    C --> E["12월 4일 · 센터 분류층 조정"]
+    C --> F["12월 5일 · 센터 점수 보정"]
 ```
 
 화살표는 **어느 가중치에서 학습을 시작했는지** 나타냅니다. 11월 29일에는 11월 24일 실험과 같은 데이터 분할을 복원해 v2에서 다시 학습했습니다. 회전 증강 후보도 v2에서 별도로 출발했습니다. 헷갈리기 쉬운 기구를 더 자주 보여주기 위해 기존 학습 사진에서 26종을 모두 포함하도록 일부를 다시 골랐습니다.
@@ -134,6 +137,12 @@ flowchart TD
 
 같은 사진을 가리거나 밝게 만든 변형에는 원본의 배경과 구도가 남습니다. 따라서 이 사진에서 이름을 잘 맞혀도 다른 날 찍은 사진에서 잘 구분한다고 판단할 수 없습니다. **새 구도에서의 평가를 남겨 두고 앱 모델 교체를 보류했습니다.**
 
+### 같은 실물의 다른 구도와 학습하지 않은 실물에서 결과가 같을까?
+
+12월 5일에는 기존 사진과 새로 확보한 사진을 기구와 구도별로 묶어 다시 학습했습니다. 이름이 불분명한 기구는 넣고 빼는 실험을 먼저 했고, 혼동이 줄어들지 않아 최종 후보에서는 제외했습니다. 기존 분류층을 직접 조정하면 다른 기구를 놓치는 문제가 생겨, 원래 가중치를 유지한 채 이름별 점수에 보정값을 더하도록 학습했습니다.
+
+**같은 기구의 다른 구도에서는 레그 컬과 파워랙을 더 자주 맞혔습니다.** 반면 해당 실물의 사진을 통째로 빼고 학습했을 때는 적중이 늘지 않았고 오답 표시가 더 잦았습니다. 이 차이 때문에 보정 모델은 현장 테스트용으로 남겼습니다. [실험과 판단 근거](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_field_448_20261205/README.md)
+
 ## 07 성능 평가와 모델 선택
 
 **사진 한 장에서 이름 하나를 먼저 보여주는 앱에는 [11월 29일 재제작본](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_min200_rebuild_20261129/README.md)을 권장합니다.** 회전 증강 후보는 기구별 탐지 평가에서 앞섰지만, 재제작본이 사진별 첫 후보와 상위 세 후보에 정답을 더 자주 올렸습니다.
@@ -157,7 +166,7 @@ flowchart TD
 
 [사진별 순위 평가 코드](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_v2_recovery/code/evaluate_app.py) · [기구별 후보 적중](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_v2_recovery/metrics/app_topk.json) · [해상도별 비교](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_v2_recovery/metrics/resolution_test_controls.csv) · [26종별 탐지 결과](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_v2_recovery/metrics/per_class_26.csv)
 
-**12월 센터 학습 전후**는 내부 검증 204장에서 두 모델 모두 448픽셀로 평가했습니다. 아래의 ‘이름과 위치’는 첫 이름이 맞고 같은 기구의 정답 상자와 IoU가 0.50 이상인 경우입니다.
+**12월 4일 센터 학습 전후**는 내부 검증 204장에서 두 모델 모두 448픽셀로 평가했습니다. 아래의 ‘이름과 위치’는 첫 이름이 맞고 같은 기구의 정답 상자와 IoU가 0.50 이상인 경우입니다.
 
 | 항목 | 추가 학습 전 | 추가 학습 후 |
 |---|---:|---:|
@@ -168,6 +177,8 @@ flowchart TD
 [센터 학습 전후 검증 집계](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_center_448_20261204/metrics/internal_validation.json)
 
 </details>
+
+12월 5일 후보는 동일한 448픽셀 기본 모델과 비교해 내부 테스트에서 이름과 위치를 한 장 더 맞혔습니다. 다시 학습한 배포 파일의 독립적인 현장 검증은 남아 있습니다. [현장 분리 평가와 내부 테스트](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_field_448_20261205/README.md#두-종류의-현장-평가)
 
 ## 08 모바일 연동
 
@@ -198,7 +209,7 @@ python SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_min200_rebuild_20
 - **여러 기구와 부분 가림**을 평가할 때는 사진 속 기구마다 상자를 붙이고, 사용자가 선택한 대상을 따로 기록할 계획입니다. 같은 기구의 연속 사진과 잘라낸 부분은 같은 묶음에 두어 학습과 평가에 걸치지 않게 합니다.
 - **앱 사용성**은 원하는 기구가 후보에 있었는지, 처음 표시한 이름이 맞았는지, 다시 선택하면 찾았는지로 나눠 확인합니다. 실기기에서는 사진을 넣고 결과를 보기까지 걸리는 시간도 측정해야 합니다.
 
-새 현장 사진을 반영한 후속 비교 학습은 계획 단계입니다. 센터 원본, 사진별 라벨·좌표와 예측 기록은 공개하지 않습니다.
+새 현장 사진을 반영한 비교 학습과 [영역 재선택 참고 코드](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_field_448_20261205/code/selection.py)의 기능 점검은 완료했습니다. 앱 화면 연결과 독립적인 현장 검증은 남아 있습니다. 센터 원본, 사진별 라벨·좌표와 예측 기록은 공개하지 않습니다.
 
 ## 10 저장소 구조와 재현 방법
 
@@ -208,6 +219,7 @@ python SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_min200_rebuild_20
 | 라벨 생성과 데이터 검사 | [docs](docs/LABELING_AND_TRAINING.md) · [데이터 준비 코드](SKKU_1398_Fitness_ML/02_dataset/SKKU1398_equipment_v1/yolo/prepare_equipment26_min100_v2.py) |
 | Colab 학습과 실행 기록 | [01_notebooks](SKKU_1398_Fitness_ML/01_notebooks) · [03_training_runs](SKKU_1398_Fitness_ML/03_training_runs) |
 | 모델·코드·평가 결과 | [04_exports_and_reports](SKKU_1398_Fitness_ML/04_exports_and_reports) · [재제작본 가중치](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_min200_rebuild_20261129/model/equipment26_min200.pt) |
-| 실험용 TFLite | [회전 증강 후보](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_v2_recovery/model/equipment26_anysize.tflite) · [센터 추가 학습 후보](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_center_448_20261204/model/equipment26_center_448.tflite) |
+| 12월 5일 현장 테스트 후보 | [TFLite](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_field_448_20261205/model/equipment26_field_448.tflite) · [실행과 재현](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_field_448_20261205/README.md) |
+| 이전 실험용 TFLite | [회전 증강 후보](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_v2_recovery/model/equipment26_anysize.tflite) · [센터 추가 학습 후보](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_center_448_20261204/model/equipment26_center_448.tflite) |
 
 학습을 재현하려면 [v2 노트북](SKKU_1398_Fitness_ML/01_notebooks/equipment26_min100_round1_20261101.ipynb)에 기록된 원본 사진과 라벨을 준비하고, [11월 보강 자료](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_min200_20261124/README.md)와 [재제작 순서](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_min200_rebuild_20261129/README.md#재현)를 따릅니다. [회전 증강 실험](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_v2_recovery/README.md)과 [센터 추가 학습](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_center_448_20261204/README.md)은 시작 가중치와 필요한 데이터가 다릅니다. 센터 실험의 완전한 재현에는 비공개 자료가 필요합니다.

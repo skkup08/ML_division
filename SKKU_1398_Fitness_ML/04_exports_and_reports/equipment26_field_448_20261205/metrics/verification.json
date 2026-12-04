@@ -1,0 +1,57 @@
+{
+  "added_channels": 100,
+  "original_weights_retained": true,
+  "only_stride32_class_layers_expanded": true,
+  "hashes": {
+    "base.tflite": "ac877852b8bc52f554b478d9e0976569aeaa9b3e377e482e49b81f80cbeb92cd",
+    "448.tflite": "b82eb74e29647cf3b65e790fcbcc68786bad7072e14d4ff96156fb0fac066f6d",
+    "prev.tflite": "785e18c56dbe2f9ac3c31dd4de93a6ceaa1fe0e9aa411db3a11b465b8ec89501",
+    "result/equipment26_field_448.tflite": "d729384f50a8eca1e8060c556e0bc60b200cb8316a55b1d219ad5a04d0bee157"
+  },
+  "val_max_score_error": 7.152557373046875e-07,
+  "val_base448": {
+    "n": 204,
+    "top1": 189,
+    "top3": 202,
+    "joint": 186,
+    "correct_shown": 188,
+    "wrong_shown": 15,
+    "abstain": 1,
+    "joint_shown": 185,
+    "chest_to_shoulder": 4,
+    "shoulder_to_chest": 0,
+    "leg_to_extension": 1,
+    "chest_joint": 7,
+    "leg_joint": 21
+  },
+  "val_updated448": {
+    "n": 204,
+    "top1": 190,
+    "top3": 202,
+    "joint": 187,
+    "correct_shown": 189,
+    "wrong_shown": 14,
+    "abstain": 1,
+    "joint_shown": 186,
+    "chest_to_shoulder": 4,
+    "shoulder_to_chest": 0,
+    "leg_to_extension": 1,
+    "chest_joint": 8,
+    "leg_joint": 21
+  },
+  "fit44_NOT_holdout": {
+    "n": 44,
+    "top1": 37,
+    "top3": 40,
+    "joint": 34,
+    "correct_shown": 37,
+    "wrong_shown": 7,
+    "abstain": 0,
+    "joint_shown": 34,
+    "chest_to_shoulder": 0,
+    "shoulder_to_chest": 0,
+    "leg_to_extension": 0,
+    "chest_joint": 1,
+    "leg_joint": 7
+  }
+}

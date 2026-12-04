@@ -1,0 +1,19 @@
+{
+  "offset": 0.35,
+  "scale": 1.0,
+  "val": {
+    "n": 204,
+    "top1": 190,
+    "top3": 202,
+    "joint": 187,
+    "correct_shown": 189,
+    "wrong_shown": 14,
+    "abstain": 1,
+    "joint_shown": 186,
+    "chest_to_shoulder": 4,
+    "shoulder_to_chest": 0,
+    "leg_to_extension": 1,
+    "chest_joint": 8,
+    "leg_joint": 21
+  }
+}

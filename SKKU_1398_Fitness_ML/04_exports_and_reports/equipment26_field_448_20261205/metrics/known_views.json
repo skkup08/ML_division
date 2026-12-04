@@ -1,0 +1,184 @@
+{
+  "runs": [
+    {
+      "fold": 0,
+      "eval_count": 7,
+      "selected": {
+        "seed": 1398,
+        "reg": 0.1,
+        "epoch": 10,
+        "blend": 0.5,
+        "val": {
+          "n": 204,
+          "top1": 189,
+          "top3": 202,
+          "joint": 186,
+          "correct_shown": 188,
+          "wrong_shown": 15,
+          "abstain": 1,
+          "joint_shown": 185,
+          "chest_to_shoulder": 4,
+          "shoulder_to_chest": 0,
+          "leg_to_extension": 1,
+          "chest_joint": 7,
+          "leg_joint": 21
+        }
+      }
+    },
+    {
+      "fold": 1,
+      "eval_count": 7,
+      "selected": {
+        "seed": 1398,
+        "reg": 0.1,
+        "epoch": 20,
+        "blend": 0.5,
+        "val": {
+          "n": 204,
+          "top1": 189,
+          "top3": 202,
+          "joint": 186,
+          "correct_shown": 188,
+          "wrong_shown": 15,
+          "abstain": 1,
+          "joint_shown": 185,
+          "chest_to_shoulder": 4,
+          "shoulder_to_chest": 0,
+          "leg_to_extension": 1,
+          "chest_joint": 7,
+          "leg_joint": 21
+        }
+      }
+    },
+    {
+      "fold": 2,
+      "eval_count": 4,
+      "selected": {
+        "seed": 1398,
+        "reg": 0.1,
+        "epoch": 20,
+        "blend": 0.5,
+        "val": {
+          "n": 204,
+          "top1": 189,
+          "top3": 202,
+          "joint": 186,
+          "correct_shown": 188,
+          "wrong_shown": 15,
+          "abstain": 1,
+          "joint_shown": 185,
+          "chest_to_shoulder": 4,
+          "shoulder_to_chest": 0,
+          "leg_to_extension": 1,
+          "chest_joint": 7,
+          "leg_joint": 21
+        }
+      }
+    },
+    {
+      "fold": 3,
+      "eval_count": 2,
+      "selected": {
+        "seed": 1398,
+        "reg": 0.1,
+        "epoch": 5,
+        "blend": 1.0,
+        "val": {
+          "n": 204,
+          "top1": 189,
+          "top3": 202,
+          "joint": 186,
+          "correct_shown": 188,
+          "wrong_shown": 15,
+          "abstain": 1,
+          "joint_shown": 185,
+          "chest_to_shoulder": 4,
+          "shoulder_to_chest": 0,
+          "leg_to_extension": 1,
+          "chest_joint": 7,
+          "leg_joint": 21
+        }
+      }
+    }
+  ],
+  "field": {
+    "all20": {
+      "n": 20,
+      "top1": 9,
+      "top3": 14,
+      "joint": 9,
+      "correct_shown": 9,
+      "wrong_shown": 9,
+      "abstain": 2,
+      "joint_shown": 9,
+      "chest_to_shoulder": 0,
+      "shoulder_to_chest": 0,
+      "leg_to_extension": 2,
+      "chest_joint": 0,
+      "leg_joint": 2
+    },
+    "rep9": {
+      "n": 9,
+      "top1": 4,
+      "top3": 6,
+      "joint": 4,
+      "correct_shown": 4,
+      "wrong_shown": 4,
+      "abstain": 1,
+      "joint_shown": 4,
+      "chest_to_shoulder": 0,
+      "shoulder_to_chest": 0,
+      "leg_to_extension": 2,
+      "chest_joint": 0,
+      "leg_joint": 1
+    },
+    "macro_joint": 0.4166666666666667,
+    "by_class_reps": {
+      "6": {
+        "n": 3,
+        "top1": 3,
+        "top3": 3,
+        "joint": 3,
+        "correct_shown": 3,
+        "wrong_shown": 0,
+        "abstain": 0,
+        "joint_shown": 3,
+        "chest_to_shoulder": 0,
+        "shoulder_to_chest": 0,
+        "leg_to_extension": 0,
+        "chest_joint": 0,
+        "leg_joint": 0
+      },
+      "14": {
+        "n": 4,
+        "top1": 1,
+        "top3": 2,
+        "joint": 1,
+        "correct_shown": 1,
+        "wrong_shown": 2,
+        "abstain": 1,
+        "joint_shown": 1,
+        "chest_to_shoulder": 0,
+        "shoulder_to_chest": 0,
+        "leg_to_extension": 2,
+        "chest_joint": 0,
+        "leg_joint": 1
+      },
+      "20": {
+        "n": 2,
+        "top1": 0,
+        "top3": 1,
+        "joint": 0,
+        "correct_shown": 0,
+        "wrong_shown": 2,
+        "abstain": 0,
+        "joint_shown": 0,
+        "chest_to_shoulder": 0,
+        "shoulder_to_chest": 0,
+        "leg_to_extension": 0,
+        "chest_joint": 0,
+        "leg_joint": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "updated448": {
+    "n": 205,
+    "top1": 190,
+    "top3": 200,
+    "joint": 190,
+    "correct_shown": 189,
+    "wrong_shown": 14,
+    "abstain": 2,
+    "joint_shown": 189,
+    "chest_to_shoulder": 0,
+    "shoulder_to_chest": 0,
+    "leg_to_extension": 0,
+    "chest_joint": 8,
+    "leg_joint": 21
+  },
+  "base448": {
+    "n": 205,
+    "top1": 189,
+    "top3": 200,
+    "joint": 189,
+    "correct_shown": 187,
+    "wrong_shown": 14,
+    "abstain": 4,
+    "joint_shown": 187,
+    "chest_to_shoulder": 0,
+    "shoulder_to_chest": 0,
+    "leg_to_extension": 0,
+    "chest_joint": 9,
+    "leg_joint": 21
+  },
+  "app640": {
+    "n": 205,
+    "top1": 184,
+    "top3": 198,
+    "joint": 184,
+    "correct_shown": 183,
+    "wrong_shown": 19,
+    "abstain": 3,
+    "joint_shown": 183,
+    "chest_to_shoulder": 4,
+    "shoulder_to_chest": 0,
+    "leg_to_extension": 0,
+    "chest_joint": 4,
+    "leg_joint": 20
+  }
+}

@@ -1,6 +1,14 @@
 # 1398피트니스센터 운동기구 인식
 
-이 모델은 헬스장 사진에서 26종 운동기구의 종류와 위치를 찾습니다. 예를 들어 트레드밀과 레그 컬 머신이 함께 찍혔다면, 앱에서 각 기구 위에 이름과 상자를 표시할 수 있습니다. 성균관대 1398피트니스센터의 기구 목록을 기준으로 학습했으며, 센터에서 직접 촬영한 사진을 이용한 성능 검증은 남아 있습니다.
+이 모델은 헬스장 사진에서 26종 운동기구의 종류와 위치를 찾습니다. 예를 들어 트레드밀과 레그 컬 머신이 함께 찍혔다면, 앱에서 각 기구 위에 이름과 상자를 표시할 수 있습니다. 성균관대 1398피트니스센터의 기구 목록을 기준으로 학습했습니다.
+
+## 2026년 12월 4일 · 센터 사진으로 추가 학습한 448픽셀 모델
+
+**앱 테스트용 후보입니다. 기존 앱 모델은 유지합니다.** 11월 29일 모델의 처리 크기를 448픽셀로 바꾸고, 센터 사진으로 기구 분류층 두 개를 추가 학습했습니다.
+
+[새 TFLite 파일](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_center_448_20261204/model/equipment26_center_448.tflite) · [학습 방법과 결과](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_center_448_20261204/README.md) · [학습·평가 코드](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_center_448_20261204/code)
+
+기존 내부 검증 사진 204장에서 추가 학습 전후를 모두 448픽셀로 비교했습니다. 1위 이름 적중은 **189 → 186장**, 이름과 위치를 함께 맞힌 사진은 **186 → 183장**이었습니다. 센터 사진과 사진별 평가 자료는 비공개입니다. 새 구도에서의 성능을 더 확인하기 전까지 앱 교체를 보류합니다.
 
 ## 2026년 11월 30일 기준 모델 선택
 
@@ -11,7 +19,7 @@
 | [11월 29일 재제작본](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_min200_rebuild_20261129/model/equipment26_anysize.tflite) | 184/205 (89.76%) | 198/205 (96.59%) | 91.95% | 77.18% |
 | [회전 증강 후보](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_v2_recovery/model/equipment26_anysize.tflite) | 176/205 (85.85%) | 190/205 (92.68%) | 97.63% | 87.32% |
 
-두 모델은 같은 테스트 사진 205장(정답 상자 207개)으로 평가했습니다. 후보 적중은 TFLite가 매긴 순위에 사진 속 정답 기구가 포함됐는지 셉니다. mAP는 기구별로 예측 상자가 정답과 얼마나 겹치는지까지 평가합니다. 탐지 평가의 입력 크기는 재제작본 640픽셀, 회전 증강 후보 448픽셀입니다. 센터에서 직접 찍은 사진에 대한 검증은 남아 있습니다. [사진별 순위 평가 코드](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_v2_recovery/code/evaluate_app.py) · [기구별 1위·상위 3개 적중 건수](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_v2_recovery/metrics/app_topk.json) · [같은 해상도에서의 탐지 비교](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_v2_recovery/metrics/resolution_test_controls.csv)
+두 모델은 같은 테스트 사진 205장(정답 상자 207개)으로 평가했습니다. 후보 적중은 TFLite가 매긴 순위에 사진 속 정답 기구가 포함됐는지 셉니다. mAP는 기구별로 예측 상자가 정답과 얼마나 겹치는지까지 평가합니다. 탐지 평가의 입력 크기는 재제작본 640픽셀, 회전 증강 후보 448픽셀입니다. 이 표에는 12월 추가 학습 모델의 결과가 포함되지 않습니다. [사진별 순위 평가 코드](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_v2_recovery/code/evaluate_app.py) · [기구별 1위·상위 3개 적중 건수](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_v2_recovery/metrics/app_topk.json) · [같은 해상도에서의 탐지 비교](SKKU_1398_Fitness_ML/04_exports_and_reports/equipment26_v2_recovery/metrics/resolution_test_controls.csv)
 
 ### 무엇을 바꿔 학습했나
 

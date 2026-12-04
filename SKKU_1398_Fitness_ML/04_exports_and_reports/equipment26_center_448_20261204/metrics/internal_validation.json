@@ -1,0 +1,31 @@
+{
+  "source": "original internal validation split",
+  "images": 204,
+  "resolution_px": 448,
+  "counts": {
+    "top1": {
+      "before": 189,
+      "after": 186
+    },
+    "top3": {
+      "before": 202,
+      "after": 196
+    },
+    "joint": {
+      "before": 186,
+      "after": 183
+    },
+    "shown": {
+      "before": 203,
+      "after": 198
+    },
+    "name025": {
+      "before": 188,
+      "after": 184
+    },
+    "joint025": {
+      "before": 185,
+      "after": 181
+    }
+  }
+}

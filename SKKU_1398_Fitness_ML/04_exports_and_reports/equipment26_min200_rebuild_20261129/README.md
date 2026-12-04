@@ -1,6 +1,8 @@
-# 1398피트니스센터 운동기구 인식 · v2 재제작본
+# v3 · 11월 29일 앱 권장 모델
 
-헬스장 사진에서 26종 운동기구의 종류와 위치를 예측하는 YOLO11n 모델입니다. 2026년 11월 29일에 기존 가중치와 같은 데이터 분할로 다시 학습했습니다.
+[AI Gym 운동기구 인식](../../../README.md) · [v1~v4 모델 파일과 학습 출발점](../../../docs/EXPERIMENTS.md#개발-단계와-모델-파일)
+
+헬스장 사진에서 26종 운동기구의 종류와 위치를 예측하는 YOLO11n 모델입니다. 2026년 11월 29일에 11월 24일과 같은 데이터 분할을 사용해 v2 가중치에서 다시 학습했습니다. 이전 기록의 ‘v2 재제작본’이 이 모델입니다.
 
 [모델 ZIP 다운로드](https://codeload.github.com/skkup08/ML_division/zip/refs/heads/build/equipment26-min200-20261129) · [앱용 TFLite](model/equipment26_anysize.tflite) · [PyTorch 가중치](model/equipment26_min200.pt) · [26종별 성능 CSV](metrics/per_class_26.csv) · [파일 SHA-256](model/checksums.json)
 
@@ -36,7 +38,7 @@ Drive 원본 ZIP 세 개와 보강용 사진 516장을 기록된 SHA-256과 대�
 
 JPEG나 PNG를 디코딩해 RGB `uint8 [1,H,W,3]` 사진 한 장을 전달합니다. 모델이 비율을 유지하면서 640×640으로 크기와 여백을 맞춥니다. TFLite의 `rank` 시그니처가 `class_scores[26]`과 `best_boxes[26,4]`를 반환합니다. 각 상자는 해당 종류에서 점수가 가장 높은 기구 하나이며, 좌표는 원본 사진 기준의 왼쪽·위·오른쪽·아래를 0~1로 표시합니다. [출력 번호와 한글 기구명](model/class_mapping.json)
 
-ZIP을 풀고 아래 명령을 실행하면 사진별 후보를 점수순으로 출력합니다. `--top-k`는 1~26, `--min-score`는 0~1입니다. 기준을 넘은 후보가 없으면 빈 목록을 반환합니다.
+`code`와 `model`이 있는 이 폴더에서 아래 명령을 실행하면 사진별 후보를 점수순으로 출력합니다. `--top-k`는 1~26, `--min-score`는 0~1입니다. 기준을 넘은 후보가 없으면 빈 목록을 반환합니다.
 
 ```bash
 python -m pip install ai-edge-litert numpy pillow

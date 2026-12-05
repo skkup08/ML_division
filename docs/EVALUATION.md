@@ -1,6 +1,6 @@
 # 기본 v4를 선택한 근거
 
-[프로젝트 소개](../README.md) · [앱 연동](APP.md) · [버전별 실험](EXPERIMENTS.md) · [기구별 집계 CSV](results.csv)
+[프로젝트 소개](../README.md) · [앱 연동](APP.md) · [v1~v4 동일 조건 비교](VERSION_COMPARISON.md) · [버전별 실험](EXPERIMENTS.md) · [기구별 집계 CSV](results.csv)
 
 ## 무엇을 정답으로 셌나?
 

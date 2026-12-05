@@ -36,22 +36,22 @@
  <rect x="-122" width="244" height="202" rx="14" fill="white"/>
  <text x="-87" y="33" font-size="22" font-weight="700" fill="#155393">05</text>
  <g transform="translate(0,49)" fill="none" stroke="#155393" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M-38-15h20l7-9h22l7 9h20v39h-76z"/><circle cy="4" r="14"/><path d="M24-6h5"/></g>
- <text y="113" font-size="26" font-weight="700" fill="#122a3b">사진 입력</text>
- <g fill="#30465a" font-size="19"><text y="149">휴대폰으로 촬영하고</text><text y="177">사진 방향을 바로잡음</text></g>
+ <text y="113" font-size="26" font-weight="700" fill="#122a3b">기구 선택</text>
+ <g fill="#30465a" font-size="19"><text y="149">사진 방향을 바로잡고</text><text y="177">기구 한 대를 선택</text></g>
  <path d="M129 103h17m-7-7 7 7-7 7" fill="none" stroke="#155393" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
 <g text-anchor="middle" transform="translate(418,64)">
  <rect x="-122" width="244" height="202" rx="14" fill="white"/>
  <text x="-87" y="33" font-size="22" font-weight="700" fill="#155393">06</text>
  <g transform="translate(0,49)" fill="none" stroke="#155393" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="-35" y="-24" width="70" height="48" rx="7"/><path d="M-16-29v5M0-29v5M16-29v5M-16 29v-5M0 29v-5M16 29v-5M-40 0h5M40 0h-5"/><text x="0" y="6" font-family="sans-serif" font-size="17" font-weight="bold" stroke="none" fill="#155393">TFLite</text></g>
  <text y="113" font-size="26" font-weight="700" fill="#122a3b">v4 실행</text>
- <g fill="#30465a" font-size="19"><text y="149">사진을 448 × 448에 맞춰</text><text y="177">26종의 점수와 위치 계산</text></g>
+ <g fill="#30465a" font-size="19"><text y="149">영역을 448 × 448에 맞춰</text><text y="177">26종의 점수와 위치 계산</text></g>
  <path d="M129 103h17m-7-7 7 7-7 7" fill="none" stroke="#155393" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
 <g text-anchor="middle" transform="translate(694,64)">
  <rect x="-122" width="244" height="202" rx="14" fill="white"/>
  <text x="-87" y="33" font-size="22" font-weight="700" fill="#155393">07</text>
  <g transform="translate(0,49)" fill="none" stroke="#155393" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="-39" y="-26" width="78" height="52" rx="5"/><path d="M-29-16h28v32h-28zM9-12h20M9 0h15M9 12h9M-23 10h17M-21-9v19M-20 1h10l2-9M-11 2v8"/></g>
  <text y="113" font-size="26" font-weight="700" fill="#122a3b">후보 표시</text>
- <g fill="#30465a" font-size="19"><text y="149">점수순으로 이름을 제안</text><text y="177">기구 위치에 사각형 표시</text></g>
+ <g fill="#30465a" font-size="19"><text y="149">위치가 다르면 다시 선택</text><text y="177">같은 위치면 이름 제안</text></g>
  <path d="M129 103h17m-7-7 7 7-7 7" fill="none" stroke="#155393" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
 <g text-anchor="middle" transform="translate(970,64)">
  <rect x="-122" width="244" height="202" rx="14" fill="white"/>

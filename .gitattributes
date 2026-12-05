@@ -1,0 +1,4 @@
+model/*.tflite binary
+model/*.json text eol=lf
+model/SHA256SUMS text eol=lf
+examples/*.jpg binary

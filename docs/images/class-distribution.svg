@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="940" height="661" viewBox="0 0 940 661" role="img" aria-labelledby="title desc">
-<title id="title">26종의 학습 사진 분포와 11월 보강분</title>
-<desc id="desc">11월 1일 학습 자료에 사진을 추가한 여섯 종류는 각각 200장이 됐다. 막대 끝의 수는 11월 29일 학습에 사용한 장수다.</desc>
+<title id="title">26종의 학습 사진 분포와 v3 보강분</title>
+<desc id="desc">v2 학습 자료에 사진을 추가한 여섯 종류는 각각 200장이 됐다. 막대 끝의 수는 v3 학습에 사용한 장수다.</desc>
 <g font-family="Noto Sans CJK KR, Malgun Gothic, Apple SD Gothic Neo, sans-serif">
 <rect x="0" y="0" width="940.00" height="661" fill="#ffffff"/>
 <text x="26" y="50" fill="#153457" font-size="25" font-weight="700">어떤 기구의 학습 사진을 보강했나</text>
 <rect x="545" y="36" width="14.00" height="14" fill="#153457"/>
-<text x="566" y="50" fill="#153457" font-size="16" font-weight="400">11월 1일</text>
+<text x="566" y="50" fill="#153457" font-size="16" font-weight="400">v2</text>
 <rect x="660" y="36" width="14.00" height="14" fill="#087d68"/>
 <text x="681" y="50" fill="#153457" font-size="16" font-weight="400">추가분</text>
 <text x="783" y="50" fill="#153457" font-size="16" font-weight="400">합계 단위  ·  장</text>

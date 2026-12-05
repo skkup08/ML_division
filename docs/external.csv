@@ -1,0 +1,64 @@
+조건,정답 기구,기본 v4 첫 후보,IoU,정답 여부,정답 영역 좌,상,우,하,공개 출처
+외부 헬스장,레그 컬,레그 컬,0.89032,정답,0.19,0,0.76,0.94,https://github.com/yuhonas/free-exercise-db/blob/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Lying_Leg_Curls/0.jpg
+외부 헬스장,레그 컬,펙토럴 플라이,0.86937,오답,0.19,0.03,0.76,1,https://github.com/yuhonas/free-exercise-db/blob/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Lying_Leg_Curls/1.jpg
+외부 헬스장,레그 컬,하이플라이(랫풀다운 대응),0.6907,오답,0.25,0,0.8,0.88,https://github.com/yuhonas/free-exercise-db/blob/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Seated_Leg_Curl/0.jpg
+외부 헬스장,레그 컬,펙토럴 플라이,0.66279,오답,0.27,0,0.79,0.88,https://github.com/yuhonas/free-exercise-db/blob/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Seated_Leg_Curl/1.jpg
+외부 헬스장,레그 컬,하이플라이(랫풀다운 대응),0.56586,오답,0.39,0.3,0.87,0.99,https://github.com/yuhonas/free-exercise-db/blob/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Standing_Leg_Curl/0.jpg
+외부 헬스장,레그 컬,파워 레그프레스,0.59766,오답,0.39,0.3,0.87,0.99,https://github.com/yuhonas/free-exercise-db/blob/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Standing_Leg_Curl/1.jpg
+외부 헬스장,파워랙,케이블 크로스오버,0.88027,오답,0.13,0,0.95,1,https://github.com/yuhonas/free-exercise-db/blob/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Rack_Pulls/0.jpg
+외부 헬스장,파워랙,케이블 크로스오버,0.85173,오답,0.15,0,0.96,1,https://github.com/yuhonas/free-exercise-db/blob/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Rack_Pulls/1.jpg
+외부 헬스장,파워랙,케이블 크로스오버,0.41422,오답,0,0,0.53,1,https://github.com/yuhonas/free-exercise-db/blob/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Barbell_Squat/0.jpg
+외부 헬스장,파워랙,하이플라이(랫풀다운 대응),0.36889,오답,0,0,0.53,1,https://github.com/yuhonas/free-exercise-db/blob/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Barbell_Squat/1.jpg
+외부 헬스장,파워랙,메가맥스,0.73436,오답,0.29,0,0.71,0.97,https://github.com/yuhonas/free-exercise-db/blob/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Reverse_Band_Power_Squat/0.jpg
+외부 헬스장,파워랙,하이플라이(랫풀다운 대응),0.71174,오답,0.29,0,0.71,0.97,https://github.com/yuhonas/free-exercise-db/blob/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Reverse_Band_Power_Squat/1.jpg
+외부 헬스장,하이플라이(랫풀다운 대응),펙토럴 플라이,0.65879,오답,0.36,0,0.69,0.64,https://github.com/yuhonas/free-exercise-db/blob/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Close-Grip_Front_Lat_Pulldown/0.jpg
+외부 헬스장,하이플라이(랫풀다운 대응),펙토럴 플라이,0.77087,오답,0.38,0,0.65,0.64,https://github.com/yuhonas/free-exercise-db/blob/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Close-Grip_Front_Lat_Pulldown/1.jpg
+외부 헬스장,하이플라이(랫풀다운 대응),하이플라이(랫풀다운 대응),0.76103,정답,0.37,0.04,0.77,0.86,https://github.com/yuhonas/free-exercise-db/blob/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Wide-Grip_Lat_Pulldown/0.jpg
+외부 헬스장,하이플라이(랫풀다운 대응),메가맥스,0.77022,오답,0.37,0.04,0.77,0.86,https://github.com/yuhonas/free-exercise-db/blob/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/exercises/Wide-Grip_Lat_Pulldown/1.jpg
+외부 헬스장,하이플라이(랫풀다운 대응),하이플라이(랫풀다운 대응),0.87629,정답,0.035,0.11,0.88,0.99,https://github.com/marshallgephart/pf-tracker/blob/c787a97a9685b74e0bf142a8972bac40d3d97932/lat-pulldown.jpg
+외부 헬스장,레그 컬,레그 익스텐션,0.95449,오답,0,0,1,1,https://github.com/marshallgephart/pf-tracker/blob/c787a97a9685b74e0bf142a8972bac40d3d97932/seated-leg-curl.jpg
+외부 상품,레그 컬,레그 익스텐션,0.80976,오답,0.122,0.239,0.926,0.887,https://github.com/morodev/fullmuscle-equipment/blob/88e8b42e9cec306bae90f8a123ca502857d71ca2/src/assets/catalog/FM-5010/primary-01-23e83c739777.webp
+외부 상품,하이플라이(랫풀다운 대응),하이플라이(랫풀다운 대응),0.93006,정답,0.2,0.071,0.838,0.939,https://github.com/morodev/fullmuscle-equipment/blob/88e8b42e9cec306bae90f8a123ca502857d71ca2/src/assets/catalog/FM-5012/primary-01-3960f6494c01.webp
+외부 상품,파워랙,메가맥스,0.96927,오답,0.189,0.103,0.87,0.992,https://github.com/morodev/fullmuscle-equipment/blob/88e8b42e9cec306bae90f8a123ca502857d71ca2/src/assets/catalog/FM-5028/primary-01-01c760f6ca78.webp
+외부 상품,하이플라이(랫풀다운 대응),하이플라이(랫풀다운 대응),0.95398,정답,0.292,0.091,0.724,0.965,https://github.com/morodev/fullmuscle-equipment/blob/88e8b42e9cec306bae90f8a123ca502857d71ca2/src/assets/catalog/FM-5031/primary-01-6262d9e312aa.webp
+외부 상품,파워랙,파워랙,0.94967,정답,0.119,0.152,0.873,0.945,https://github.com/morodev/fullmuscle-equipment/blob/88e8b42e9cec306bae90f8a123ca502857d71ca2/src/assets/catalog/FM-5035/primary-01-a830574f7546.webp
+외부 상품,하이플라이(랫풀다운 대응),하이플라이(랫풀다운 대응),0.91995,정답,0.164,0.062,0.823,0.937,https://github.com/morodev/fullmuscle-equipment/blob/88e8b42e9cec306bae90f8a123ca502857d71ca2/src/assets/catalog/FM-5052/primary-01-61eef6411d2e.webp
+외부 상품,레그 컬,싯업,0.96973,오답,0.08,0.344,0.912,0.855,https://github.com/morodev/fullmuscle-equipment/blob/88e8b42e9cec306bae90f8a123ca502857d71ca2/src/assets/catalog/FM-5056/primary-01-0a09f603d00f.webp
+외부 상품,하이플라이(랫풀다운 대응),하이플라이(랫풀다운 대응),0.96429,정답,0.148,0.116,0.844,0.937,https://github.com/morodev/fullmuscle-equipment/blob/88e8b42e9cec306bae90f8a123ca502857d71ca2/src/assets/catalog/FM-5108/primary-01-adfef1ddc11a.webp
+외부 상품,하이플라이(랫풀다운 대응),하이플라이(랫풀다운 대응),0.98799,정답,0.164,0.07,0.864,0.929,https://github.com/morodev/fullmuscle-equipment/blob/88e8b42e9cec306bae90f8a123ca502857d71ca2/src/assets/catalog/FM-5208/primary-01-107745d70317.webp
+외부 상품,하이플라이(랫풀다운 대응),하이플라이(랫풀다운 대응),0.985,정답,0.081,0.089,0.914,0.923,https://github.com/morodev/fullmuscle-equipment/blob/88e8b42e9cec306bae90f8a123ca502857d71ca2/src/assets/catalog/FM-7712/primary-01-d4329524aab1.webp
+외부 상품,하이플라이(랫풀다운 대응),체스트 프레스,0.97493,오답,0.1525,0.085,0.85875,0.955,https://github.com/morodev/fullmuscle-equipment/blob/88e8b42e9cec306bae90f8a123ca502857d71ca2/src/assets/catalog/FM-8112/primary-01-b01b7bf2fc47.webp
+외부 상품,레그 컬,앱도미널,0.97576,오답,0.06875,0.1225,0.86,0.935,https://github.com/morodev/fullmuscle-equipment/blob/88e8b42e9cec306bae90f8a123ca502857d71ca2/src/assets/catalog/FM-8115/primary-01-b9753b2185f8.webp
+외부 상품,레그 컬,레그 컬,0.96396,정답,0.118,0.153,0.965,0.888,https://github.com/morodev/fullmuscle-equipment/blob/88e8b42e9cec306bae90f8a123ca502857d71ca2/src/assets/catalog/FM-8210/primary-01-4523b9661e25.webp
+외부 상품,하이플라이(랫풀다운 대응),하이플라이(랫풀다운 대응),0.97438,정답,0.2,0.073,0.885,0.952,https://github.com/morodev/fullmuscle-equipment/blob/88e8b42e9cec306bae90f8a123ca502857d71ca2/src/assets/catalog/FM-8212/primary-01-a5aa2f0c37a1.webp
+외부 상품,레그 컬,앱도미널,0.97263,오답,0.086,0.13,0.941,0.909,https://github.com/morodev/fullmuscle-equipment/blob/88e8b42e9cec306bae90f8a123ca502857d71ca2/src/assets/catalog/FM-8311/primary-01-fcc9674f25d5.webp
+외부 상품,레그 컬,레그 익스텐션,0.96452,오답,0.047,0.038,0.907,0.971,https://github.com/morodev/fullmuscle-equipment/blob/88e8b42e9cec306bae90f8a123ca502857d71ca2/src/assets/catalog/FM-GB-5001/primary-01-dfd2e77e6201.webp
+외부 상품,하이플라이(랫풀다운 대응),하이플라이(랫풀다운 대응),0.96802,정답,0.208,0.021,0.89,0.95,https://github.com/morodev/fullmuscle-equipment/blob/88e8b42e9cec306bae90f8a123ca502857d71ca2/src/assets/catalog/FM-GB-5008/primary-01-1f0a701bcd46.webp
+외부 상품,레그 컬,레그 컬,0.98174,정답,0.041,0.055,0.95,0.961,https://github.com/morodev/fullmuscle-equipment/blob/88e8b42e9cec306bae90f8a123ca502857d71ca2/src/assets/catalog/FM-GB-5044-1/primary-01-8c93905482cb.webp
+외부 상품,레그 컬,레그 익스텐션,0.94368,오답,0.086,0.037,0.909,0.953,https://github.com/morodev/fullmuscle-equipment/blob/88e8b42e9cec306bae90f8a123ca502857d71ca2/src/assets/catalog/FM-GC-5001/primary-01-6dbf460396f1.webp
+외부 상품,하이플라이(랫풀다운 대응),하이플라이(랫풀다운 대응),0.96956,정답,0.19,0.052,0.863,0.963,https://github.com/morodev/fullmuscle-equipment/blob/88e8b42e9cec306bae90f8a123ca502857d71ca2/src/assets/catalog/FM-GC-5008/primary-01-1a0c966da573.webp
+외부 상품,하이플라이(랫풀다운 대응),하이플라이(랫풀다운 대응),0.98556,정답,0.178,0.056,0.785,0.956,https://github.com/morodev/fullmuscle-equipment/blob/88e8b42e9cec306bae90f8a123ca502857d71ca2/src/assets/catalog/FM-GC-5020/primary-01-9421c640a173.webp
+외부 상품,레그 컬,레그 컬,0.98365,정답,0.033,0.056,0.942,0.967,https://github.com/morodev/fullmuscle-equipment/blob/88e8b42e9cec306bae90f8a123ca502857d71ca2/src/assets/catalog/FM-GC-5044/primary-01-7d2825ea0a9a.webp
+외부 상품,레그 컬,레그 컬,0.97393,정답,0.073,0.057,0.954,0.953,https://github.com/morodev/fullmuscle-equipment/blob/88e8b42e9cec306bae90f8a123ca502857d71ca2/src/assets/catalog/FM-GC-5044-1/primary-01-58b2b1be1c18.webp
+외부 상품,파워랙,체스트 프레스,0.98686,오답,0.125,0.102,0.929,0.891,https://github.com/morodev/fullmuscle-equipment/blob/88e8b42e9cec306bae90f8a123ca502857d71ca2/src/assets/catalog/FM-GC-5051/primary-01-f472106bb783.webp
+외부 상품,파워랙,메가맥스,0.97676,오답,0.19,0.1062753036437247,0.765,0.8937246963562753,https://github.com/morodev/fullmuscle-equipment/blob/88e8b42e9cec306bae90f8a123ca502857d71ca2/src/assets/catalog/FM-GC-5073/primary-01-a1b7f11d144f.webp
+외부 상품,하이플라이(랫풀다운 대응),하이플라이(랫풀다운 대응),0.99187,정답,0.172,0.066,0.808,0.977,https://github.com/morodev/fullmuscle-equipment/blob/88e8b42e9cec306bae90f8a123ca502857d71ca2/src/assets/catalog/FM-GC-5093/primary-01-b94c0e759b46.webp
+외부 상품,레그 컬,레그 컬,0.96568,정답,0.122,0.083,0.895,0.92,https://github.com/morodev/fullmuscle-equipment/blob/88e8b42e9cec306bae90f8a123ca502857d71ca2/src/assets/catalog/FM-GM-5044/primary-01-af082f777479.webp
+외부 상품,레그 컬,레그 컬,0.97593,정답,0.11,0.088,0.931,0.92,https://github.com/morodev/fullmuscle-equipment/blob/88e8b42e9cec306bae90f8a123ca502857d71ca2/src/assets/catalog/FM-GM-5044-1/primary-01-e5653d3605b8.webp
+외부 상품,레그 컬,레그 익스텐션,0.94494,오답,0.095,0.069,0.894,0.94,https://github.com/morodev/fullmuscle-equipment/blob/88e8b42e9cec306bae90f8a123ca502857d71ca2/src/assets/catalog/FM-GS-5001/primary-01-2c9a4bd8f4c6.webp
+외부 상품,레그 컬,레그 컬,0.97004,정답,0.048,0.092,0.957,0.894,https://github.com/morodev/fullmuscle-equipment/blob/88e8b42e9cec306bae90f8a123ca502857d71ca2/src/assets/catalog/FM-GS-5044/primary-01-b173a4793436.webp
+외부 상품,레그 컬,레그 익스텐션,0.93979,오답,0.131,0.088,0.86,0.916,https://github.com/morodev/fullmuscle-equipment/blob/88e8b42e9cec306bae90f8a123ca502857d71ca2/src/assets/catalog/FM-GT-5001/primary-01-a75305999f3e.webp
+외부 상품,하이플라이(랫풀다운 대응),하이플라이(랫풀다운 대응),0.98842,정답,0.23,0.083,0.767,0.917,https://github.com/morodev/fullmuscle-equipment/blob/88e8b42e9cec306bae90f8a123ca502857d71ca2/src/assets/catalog/FM-GT-5020/primary-01-f24f49a50ac9.webp
+외부 상품,레그 컬,레그 컬,0.96732,정답,0.158,0.085,0.957,0.927,https://github.com/morodev/fullmuscle-equipment/blob/88e8b42e9cec306bae90f8a123ca502857d71ca2/src/assets/catalog/FM-GT-5044/primary-01-b8d47ca31bf0.webp
+외부 상품,레그 컬,레그 익스텐션,0.89792,오답,0.144,0.106,0.84,0.94,https://github.com/morodev/fullmuscle-equipment/blob/88e8b42e9cec306bae90f8a123ca502857d71ca2/src/assets/catalog/FM-N8001/primary-01-ade512642bc4.webp
+외부 상품,하이플라이(랫풀다운 대응),하이플라이(랫풀다운 대응),0.95044,정답,0.179,0.098,0.86,0.962,https://github.com/morodev/fullmuscle-equipment/blob/88e8b42e9cec306bae90f8a123ca502857d71ca2/src/assets/catalog/FM-N8008/primary-01-4427f4cdf4ad.webp
+외부 상품,레그 컬,레그 컬,0.95418,정답,0.144,0.086,0.925,0.96,https://github.com/morodev/fullmuscle-equipment/blob/88e8b42e9cec306bae90f8a123ca502857d71ca2/src/assets/catalog/FM-N8044/primary-01-bb906d693dd7.webp
+외부 상품,파워랙,파워랙,0.99576,정답,0.198,0.037,0.833,0.966,https://github.com/morodev/fullmuscle-equipment/blob/88e8b42e9cec306bae90f8a123ca502857d71ca2/src/assets/catalog/FM-Q1014/primary-01-1201c91abd1b.webp
+외부 상품,파워랙,파워랙,0.9881,정답,0.132,0.036,0.876,0.973,https://github.com/morodev/fullmuscle-equipment/blob/88e8b42e9cec306bae90f8a123ca502857d71ca2/src/assets/catalog/FM-Q1015/primary-01-c64052532a32.webp
+외부 상품,파워랙,메가맥스,0.9821,오답,0.207,0.036,0.882,0.978,https://github.com/morodev/fullmuscle-equipment/blob/88e8b42e9cec306bae90f8a123ca502857d71ca2/src/assets/catalog/FM-Q1037/primary-01-67081f84af36.webp
+외부 상품,파워랙,메가맥스,0.97445,오답,0.139,0.038,0.882,0.966,https://github.com/morodev/fullmuscle-equipment/blob/88e8b42e9cec306bae90f8a123ca502857d71ca2/src/assets/catalog/FM-Q1041/primary-01-10e8df74b420.webp
+외부 상품,파워랙,파워랙,0.97279,정답,0.25,0.038,0.771,0.964,https://github.com/morodev/fullmuscle-equipment/blob/88e8b42e9cec306bae90f8a123ca502857d71ca2/src/assets/catalog/FM-Q1048/primary-01-2daabe157216.webp
+외부 상품,파워랙,메가맥스,0.97198,오답,0.117,0.087,0.845,0.966,https://github.com/morodev/fullmuscle-equipment/blob/88e8b42e9cec306bae90f8a123ca502857d71ca2/src/assets/catalog/FM-Q1078A/primary-01-73cc9539c151.webp
+외부 상품,하이플라이(랫풀다운 대응),하이플라이(랫풀다운 대응),0.96479,정답,0.165,0.06625,0.885,0.95,https://github.com/morodev/fullmuscle-equipment/blob/88e8b42e9cec306bae90f8a123ca502857d71ca2/src/assets/catalog/FM-X6008/primary-01-255bf62e1865.webp
+외부 상품,하이플라이(랫풀다운 대응),하이플라이(랫풀다운 대응),0.97717,정답,0.25875,0.05,0.7775,0.95875,https://github.com/morodev/fullmuscle-equipment/blob/88e8b42e9cec306bae90f8a123ca502857d71ca2/src/assets/catalog/FM-X6020/primary-01-3bf439ea6971.webp
+외부 상품,레그 컬,레그 컬,0.96425,정답,0.08428571428571428,0.09928571428571428,0.9507142857142857,0.9314285714285714,https://github.com/morodev/fullmuscle-equipment/blob/88e8b42e9cec306bae90f8a123ca502857d71ca2/src/assets/catalog/FM-X8210/primary-01-ae210beb3afe.webp

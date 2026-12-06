@@ -57,15 +57,54 @@ v1~v3는 각 버전에서 학습한 사진 전체를 셉니다. v4 행은 **추�
 
 ### 버전별 검증 그래프
 
-v1~v3의 선은 매 에포크의 **검증 점수(mAP50–95)**입니다. 이름과 위치를 함께 평가하며 높을수록 좋습니다. **청록색 점**은 선택한 회차, **주황색 점**은 마지막 회차입니다. 각 그래프의 세로축 범위와 학습 조건이 다르므로 버전 간 성능은 [같은 조건에서 비교한 표](#같은-조건에서-비교한-성능)를 보세요.
+#### v1~v3 · 어느 회차를 선택했나?
 
-![v1은 16회 중 1회, v2는 70회 중 50회, v3는 8회 중 7회가 최고점입니다. v4는 검증 사진 204장 중 187장을 맞힌 보정 방법을 선택했습니다.](docs/images/validation-v1-v4.svg)
+가로축은 각 버전의 첫 회차부터 센 에포크, 세로축은 이름과 위치를 함께 평가한 검증 점수(mAP50–95)입니다. **●는 최고점으로 선택한 회차, □는 마지막 회차**입니다. 선은 실제로 학습한 구간까지만 이어집니다.
 
-- **v1과 v2**는 최고점 이후 각각 15회와 20회 동안 기록을 넘지 못해 학습을 멈췄습니다.
-- **v3**는 정해 둔 8회까지 학습했습니다. 7회차의 점수가 마지막 회차보다 높았습니다.
-- **v4**는 에포크 없이 보정식을 계산하므로 막대로 **방법별 검증 정답 수**를 표시했습니다. 187장으로 동률인 방법 중 센터 평가 결과도 확인해, 기존 정답의 점수 변화를 억제하는 방법을 선택했습니다.
+![같은 축에 겹친 검증 곡선. v1은 16회 중 1회, v2는 70회 중 50회, v3는 8회 중 7회에 최고점을 기록했습니다.](docs/images/validation-v1-v3.svg)
 
-[그래프 크게 보기](docs/images/validation-v1-v4.svg) · [v1 회차별 기록](docs/evidence/v1-validation.csv) ([추출 원본](SKKU_1398_Fitness_ML/04_exports_and_reports/v1_detector/best.pt)) · [v2 기록](SKKU_1398_Fitness_ML/03_training_runs/v2_retrained/fit/results.csv) · [v3 기록](SKKU_1398_Fitness_ML/04_exports_and_reports/v3_retrained/metrics/training_history.csv) · [v4 선택 근거](SKKU_1398_Fitness_ML/04_exports_and_reports/v4_field/SELECTIVE.md)
+**왜 더 학습해도 점수가 내려갈까요?** 학습 사진에서 오차를 줄인 변화가 별도의 검증 사진에서는 이름이나 상자 위치를 덜 정확하게 만들 수 있습니다. v2도 초반에 점수가 떨어졌다가 50회차에 최고점을 기록했습니다. 한 번의 하락만으로 과적합을 판단하기는 어렵습니다.
+
+v1과 v2는 각각 15회, 20회 연속 최고점을 넘지 못해 종료했습니다. v3는 정해 둔 8회까지 학습했습니다. 버전마다 출발 모델과 학습 조건이 달라서 최종 성능은 [같은 조건에서 비교한 표](#같은-조건에서-비교한-성능)로 확인하세요.
+
+[그래프 크게 보기](docs/images/validation-v1-v3.svg) · [v1 회차별 기록](docs/evidence/v1-validation.csv) ([추출 원본](SKKU_1398_Fitness_ML/04_exports_and_reports/v1_detector/best.pt)) · [v2 기록](SKKU_1398_Fitness_ML/03_training_runs/v2_retrained/fit/results.csv) · [v3 기록](SKKU_1398_Fitness_ML/04_exports_and_reports/v3_retrained/metrics/training_history.csv) · [v4 선택 근거](SKKU_1398_Fitness_ML/04_exports_and_reports/v4_field/SELECTIVE.md)
+
+#### v4 · 내부 검증에서 동점이면 어떻게 골랐나?
+
+v4는 에포크 없이 보정식을 구합니다. 아래 막대는 방법별로 **첫 후보의 이름과 위치를 함께 맞힌 사진 수**입니다. 별표가 최종 선택입니다.
+
+![내부 검증에서 네 방법이 187장으로 동점입니다. 이름 오류만 보정한 방법과 기존 정답 보호를 추가한 방법은 센터에서도 새 구도 14장, 실물 제외 9장으로 같습니다.](docs/images/validation-v4.svg)
+
+1. 내부 검증에서는 네 방법이 **204장 중 187장**으로 같았습니다.
+2. 센터에서 **같은 기구를 다른 각도로 찍은 사진**은 그중 두 방법이 20장 중 14장을 맞혀 나머지 두 방법보다 2장 앞섰습니다. **그 기구의 센터 사진을 학습에서 전부 빼면** 네 방법 모두 9장이었습니다.
+3. 마지막 두 방법은 센터에서도 동점이었습니다. 기존에 맞히던 답을 최대한 유지하려고 **점수가 바뀌는 데 더 큰 불이익을 주는 방법**을 골랐습니다. 보호를 추가해 정답이 더 늘어난 효과는 확인되지 않았습니다.
+
+센터 두 조건은 같은 실물 3대의 사진 20장으로 비교한 개발용 평가입니다. [평가 방법과 선택 근거](SKKU_1398_Fitness_ML/04_exports_and_reports/v4_field/SELECTIVE.md#후보-선택)
+
+### 버전별 학습과 앱 인식 순서도
+
+그림 위쪽은 정답을 표시한 사진으로 학습하는 과정, 아래쪽은 저장한 모델로 새 사진을 인식하는 과정입니다. 이전 버전은 펼쳐서 볼 수 있습니다. [앱용 v4 순서도](#v4는-v3에서-무엇을-더-배웠나)
+
+<details>
+<summary>v1 · 26종으로 확장</summary>
+
+![v1의 학습과 새 사진 인식 과정](docs/images/training-v1.svg)
+
+</details>
+
+<details>
+<summary>v2 · 부족한 기구 사진 보강</summary>
+
+![v2의 학습과 새 사진 인식 과정](docs/images/training-v2.svg)
+
+</details>
+
+<details>
+<summary>v3 · 비슷한 기구 구분</summary>
+
+![v3의 학습과 새 사진 인식 과정](docs/images/training-v3.svg)
+
+</details>
 
 ### v4는 v3에서 무엇을 더 배웠나?
 

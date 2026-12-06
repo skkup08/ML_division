@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="510" viewBox="0 0 1000 510" role="img"><title>v1 학습과 새 사진 인식</title><g font-family="Noto Sans CJK KR, Malgun Gothic, Apple SD Gothic Neo, sans-serif" text-anchor="middle">
+<rect x="0" y="0" width="1000" height="510" rx="12" fill="white"/>
+<rect x="0" y="0" width="1000" height="210" rx="12" fill="#e2f5ef"/>
+<text x="151" y="42" font-size="28" fill="#077873" font-weight="700">v1 · 학습할 때</text>
+<text x="835" y="41" font-size="22" fill="#077873" font-weight="400">정답을 표시한 사진</text>
+<rect x="21" y="62" width="294" height="128" rx="12" fill="white"/>
+<text x="168" y="98" font-size="24" fill="#183344" font-weight="700">24종 모델에서 출발</text>
+<text x="168" y="136" font-size="20" fill="#183344" font-weight="400">센터 목록에 맞춰 대상을</text>
+<text x="168" y="167" font-size="20" fill="#183344" font-weight="400">26종으로 확장</text>
+<text x="334" y="137" font-size="30" fill="#077873" font-weight="400">→</text>
+<rect x="353" y="62" width="294" height="128" rx="12" fill="white"/>
+<text x="500" y="98" font-size="24" fill="#183344" font-weight="700">정답과 비교</text>
+<text x="500" y="136" font-size="20" fill="#183344" font-weight="400">기구 이름과 상자 위치를</text>
+<text x="500" y="167" font-size="20" fill="#183344" font-weight="400">함께 맞히도록 학습</text>
+<text x="666" y="137" font-size="30" fill="#077873" font-weight="400">→</text>
+<rect x="685" y="62" width="294" height="128" rx="12" fill="white"/>
+<text x="832" y="98" font-size="24" fill="#183344" font-weight="700">검증으로 선택</text>
+<text x="832" y="136" font-size="20" fill="#183344" font-weight="400">16회 중 1회차가</text>
+<text x="832" y="167" font-size="20" fill="#183344" font-weight="400">가장 높은 점수</text>
+<rect x="0" y="300" width="1000" height="210" rx="12" fill="#e8f2fb"/>
+<text x="151" y="342" font-size="28" fill="#195887" font-weight="700">앱에서 인식할 때</text>
+<text x="835" y="341" font-size="22" fill="#195887" font-weight="400">정답 표시가 없는 새 사진</text>
+<rect x="21" y="362" width="294" height="128" rx="12" fill="white"/>
+<text x="168" y="398" font-size="24" fill="#183344" font-weight="700">사진 입력</text>
+<text x="168" y="436" font-size="20" fill="#183344" font-weight="400">인식할 기구가 보이도록</text>
+<text x="168" y="467" font-size="20" fill="#183344" font-weight="400">사진 한 장을 준비</text>
+<text x="334" y="437" font-size="30" fill="#195887" font-weight="400">→</text>
+<rect x="353" y="362" width="294" height="128" rx="12" fill="white"/>
+<text x="500" y="398" font-size="24" fill="#183344" font-weight="700">특징 찾기</text>
+<text x="500" y="436" font-size="20" fill="#183344" font-weight="400">v1가 학습한 방식으로</text>
+<text x="500" y="467" font-size="20" fill="#183344" font-weight="400">사진의 특징을 계산</text>
+<text x="666" y="437" font-size="30" fill="#195887" font-weight="400">→</text>
+<rect x="685" y="362" width="294" height="128" rx="12" fill="white"/>
+<text x="832" y="398" font-size="24" fill="#183344" font-weight="700">후보와 위치 확인</text>
+<text x="832" y="436" font-size="20" fill="#183344" font-weight="400">이름별 점수를 비교하고</text>
+<text x="832" y="467" font-size="20" fill="#183344" font-weight="400">후보와 상자를 보여줌</text>
+<rect x="240" y="221" width="520" height="47" rx="24" fill="#183344"/>
+<text x="500" y="252" font-size="23" fill="white" font-weight="700">선택한 가중치를 v1 모델에 저장</text>
+<text x="500" y="293" font-size="23" fill="#183344" font-weight="400">↓</text></g></svg>
